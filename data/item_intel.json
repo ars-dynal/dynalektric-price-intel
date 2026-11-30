@@ -1,28 +1,28 @@
 {
- "generated_at_utc": "2026-11-23T15:49:05Z",
+ "generated_at_utc": "2026-11-30T16:43:47Z",
  "cat_tpm": {
-  "EL": 0.6,
-  "CU": 1.4,
+  "CU": 1.3,
+  "EL": 0.8,
   "EN": 0.0,
   "TM": 0.0,
   "CM": 0.7,
   "FS": 0.0,
-  "IN": 0.5,
-  "CC": 1.0,
-  "CF": 0.0,
-  "AN": 0.9,
+  "IN": 0.6,
+  "CC": 1.1,
+  "CF": 0.1,
+  "AN": 1.0,
   "PN": 0.0,
   "PR": 0.0,
   "SE": -0.8,
-  "CH": 2.2,
-  "AL": 1.0,
+  "CH": 2.4,
+  "AL": 0.8,
   "MF": 0.2,
-  "PK": 0.3
+  "PK": 0.4
  },
  "items": {
   "EL-777-00622": {
    "ew": 70000.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 70000.0,
    "lpod": "2026-03-04",
@@ -43,9 +43,9 @@
    ]
   },
   "EL-777-00101": {
-   "ew": 2131.59,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": -0.4,
+   "ew": 2128.44,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 2100.0,
    "lpod": "2026-03-27",
    "avg180": null,
@@ -60,9 +60,9 @@
    ]
   },
   "CU-222-00079": {
-   "ew": 65.03,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +10.0%",
-   "tpm": 1.9,
+   "ew": 63.86,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +6.8%",
+   "tpm": 1.1,
    "lpo": 61.0,
    "lpod": "2026-08-03",
    "avg180": 61.0,
@@ -77,8 +77,8 @@
    ]
   },
   "CU-222-00081": {
-   "ew": 147.39,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 154.0,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 154.0,
    "lpod": "2026-03-27",
@@ -94,8 +94,8 @@
    ]
   },
   "CU-222-00082": {
-   "ew": 166.67,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 174.0,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 174.0,
    "lpod": "2026-03-27",
@@ -133,13 +133,13 @@
    ]
   },
   "EL-777-00516": {
-   "ew": 1649.33,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 1652.36,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 1661.51,
    "lpod": "2026-03-27",
    "avg180": null,
-   "avg12": 1649.0,
+   "avg12": 1655.26,
    "npo": 8,
    "vend": [
     {
@@ -155,13 +155,13 @@
    ]
   },
   "EL-777-00517": {
-   "ew": 1649.33,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 1652.36,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 1580.0,
    "lpod": "21/03/2025",
    "avg180": 1580.0,
-   "avg12": 1637.0,
+   "avg12": 1649.0,
    "npo": 9,
    "vend": [
     {
@@ -182,13 +182,13 @@
    ]
   },
   "EL-777-00518": {
-   "ew": 1649.33,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 1652.36,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 1820.0,
    "lpod": "21/03/2025",
    "avg180": 1820.0,
-   "avg12": 1655.26,
+   "avg12": 1661.51,
    "npo": 9,
    "vend": [
     {
@@ -209,13 +209,13 @@
    ]
   },
   "EL-777-00552": {
-   "ew": 1653.38,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 1657.59,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 1661.51,
    "lpod": "2026-03-27",
    "avg180": null,
-   "avg12": 1655.26,
+   "avg12": 1661.51,
    "npo": 6,
    "vend": [
     {
@@ -231,13 +231,13 @@
    ]
   },
   "EL-777-00553": {
-   "ew": 4151.64,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +10.0%",
-   "tpm": 1.2,
+   "ew": 3795.61,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 3797.25,
    "lpod": "2026-03-27",
    "avg180": null,
-   "avg12": 3794.62,
+   "avg12": 3797.25,
    "npo": 6,
    "vend": [
     {
@@ -253,9 +253,9 @@
    ]
   },
   "EL-777-00029": {
-   "ew": 684.26,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -2.2%/mo \u2192 projected -6.4%",
-   "tpm": -2.0,
+   "ew": 679.66,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -6.8%",
+   "tpm": -2.1,
    "lpo": 860.0,
    "lpod": "27/05/2025",
    "avg180": 780.0,
@@ -270,9 +270,9 @@
    ]
   },
   "EN-888-00003": {
-   "ew": 3486.53,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -10.0%",
-   "tpm": -2.5,
+   "ew": 3457.36,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -2.9%/mo \u2192 projected -10.0%",
+   "tpm": -2.8,
    "lpo": 4655.0,
    "lpod": "21/01/2025",
    "avg180": 4655.0,
@@ -292,9 +292,9 @@
    ]
   },
   "EN-888-00004": {
-   "ew": 3486.53,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -10.0%",
-   "tpm": -2.5,
+   "ew": 3457.36,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -2.9%/mo \u2192 projected -10.0%",
+   "tpm": -2.8,
    "lpo": 4655.0,
    "lpod": "21/01/2025",
    "avg180": 4655.0,
@@ -315,7 +315,7 @@
   },
   "EL-777-00514": {
    "ew": 1080.0,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 1080.0,
    "lpod": "2026-03-27",
@@ -336,9 +336,9 @@
    ]
   },
   "EL-777-00515": {
-   "ew": 2703.17,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +10.0%",
-   "tpm": 1.9,
+   "ew": 2718.6,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +10.0%",
+   "tpm": 2.5,
    "lpo": 2650.0,
    "lpod": "2026-07-18",
    "avg180": 2650.0,
@@ -359,8 +359,8 @@
   },
   "EL-777-00521": {
    "ew": 2090.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 2090.0,
    "lpod": "2026-03-27",
    "avg180": null,
@@ -381,8 +381,8 @@
   },
   "EL-777-00522": {
    "ew": 1000.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 1000.0,
    "lpod": "2026-03-27",
    "avg180": null,
@@ -402,13 +402,13 @@
    ]
   },
   "EL-777-00585": {
-   "ew": 1048.88,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 1061.04,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1100.0,
    "lpod": "2026-07-18",
    "avg180": 1100.0,
-   "avg12": 950.0,
+   "avg12": 1025.0,
    "npo": 5,
    "vend": [
     {
@@ -424,9 +424,9 @@
    ]
   },
   "EL-777-00026": {
-   "ew": 7534.58,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
-   "tpm": -0.6,
+   "ew": 7500.0,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 7500.0,
    "lpod": "27/05/2025",
    "avg180": 7500.0,
@@ -451,13 +451,13 @@
    ]
   },
   "EL-777-00078": {
-   "ew": 33.84,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +5.7%/mo \u2192 projected +10.0%",
-   "tpm": 6.4,
+   "ew": 34.39,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +6.4%/mo \u2192 projected +10.0%",
+   "tpm": 7.0,
    "lpo": 35.5,
    "lpod": "2026-08-03",
    "avg180": 35.5,
-   "avg12": 24.85,
+   "avg12": 26.7,
    "npo": 10,
    "vend": [
     {
@@ -468,13 +468,13 @@
    ]
   },
   "EL-777-00079": {
-   "ew": 10.97,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +6.2%/mo \u2192 projected +10.0%",
+   "ew": 11.18,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +6.3%/mo \u2192 projected +10.0%",
    "tpm": 6.8,
    "lpo": 11.15,
    "lpod": "2026-08-03",
    "avg180": 11.15,
-   "avg12": 8.95,
+   "avg12": 10.9,
    "npo": 10,
    "vend": [
     {
@@ -485,8 +485,8 @@
    ]
   },
   "EL-777-00080": {
-   "ew": 16.06,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +8.5%",
+   "ew": 16.15,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +8.6%",
    "tpm": 3.2,
    "lpo": 12.0,
    "lpod": "27/05/2025",
@@ -503,7 +503,7 @@
   },
   "EL-777-00081": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -520,7 +520,7 @@
   },
   "TMP-000-00011": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -537,7 +537,7 @@
   },
   "TMP-000-00015": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -554,7 +554,7 @@
   },
   "TMP-000-00016": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -571,7 +571,7 @@
   },
   "TMP-000-00017": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -588,7 +588,7 @@
   },
   "TMP-000-00018": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -605,7 +605,7 @@
   },
   "TMP-000-00019": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -622,7 +622,7 @@
   },
   "TMP-000-00261": {
    "ew": 18.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 18.0,
    "lpod": "2026-08-03",
@@ -638,8 +638,8 @@
    ]
   },
   "CMP-444-00050": {
-   "ew": 401.43,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +3.2%",
+   "ew": 402.81,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +3.3%",
    "tpm": 1.2,
    "lpo": 355.0,
    "lpod": "27/05/2025",
@@ -656,7 +656,7 @@
   },
   "EN-888-00005": {
    "ew": 6500.0,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 6500.0,
    "lpod": "2026-08-03",
@@ -678,7 +678,7 @@
   },
   "EN-888-00006": {
    "ew": 6500.0,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 6500.0,
    "lpod": "2026-08-03",
@@ -700,12 +700,12 @@
   },
   "MFS-111-00057": {
    "ew": 38500.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 40000.0,
    "lpod": "21/01/2025",
    "avg180": 40000.0,
-   "avg12": 38500.0,
+   "avg12": 39250.0,
    "npo": 5,
    "vend": [
     {
@@ -722,7 +722,7 @@
   },
   "FST-999-00082": {
    "ew": 4.0,
-   "ewb": "age-weighted avg of 16 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 0.2,
    "lpo": 4.0,
    "lpod": "2026-11-05",
@@ -744,8 +744,8 @@
   },
   "FST-999-00083": {
    "ew": 5.98,
-   "ewb": "age-weighted avg of 17 PO(s), half-life 90d",
-   "tpm": 0.5,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 6.0,
    "lpod": "2026-11-05",
    "avg180": 6.0,
@@ -765,9 +765,9 @@
    ]
   },
   "FST-999-00084": {
-   "ew": 12.96,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
-   "tpm": 0.4,
+   "ew": 12.95,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.5,
    "lpo": 13.0,
    "lpod": "2026-11-05",
    "avg180": 13.0,
@@ -788,7 +788,7 @@
   },
   "FST-999-00085": {
    "ew": 8.0,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, 1 outlier(s) dropped",
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, 1 outlier(s) dropped",
    "tpm": 0.0,
    "lpo": 8.0,
    "lpod": "2026-11-05",
@@ -815,8 +815,8 @@
   },
   "FST-999-00086": {
    "ew": 2.01,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": -0.4,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
+   "tpm": -0.5,
    "lpo": 2.0,
    "lpod": "2026-11-05",
    "avg180": 2.0,
@@ -837,8 +837,8 @@
   },
   "FST-999-00155": {
    "ew": 0.76,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
-   "tpm": -0.0,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 0.67,
    "lpod": "27/05/2025",
    "avg180": 0.76,
@@ -854,7 +854,7 @@
   },
   "FST-999-00394": {
    "ew": 0.23,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 0.28,
    "lpod": "27/05/2025",
@@ -875,9 +875,9 @@
    ]
   },
   "FST-999-00443": {
-   "ew": 2.5,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
-   "tpm": -0.4,
+   "ew": 2.49,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": -0.3,
    "lpo": 2.48,
    "lpod": "2026-10-30",
    "avg180": 2.48,
@@ -892,8 +892,8 @@
    ]
   },
   "FST-999-00017": {
-   "ew": 0.77,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -6.3%",
+   "ew": 0.76,
+   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -6.5%",
    "tpm": -2.2,
    "lpo": 0.9,
    "lpod": "29/04/2025",
@@ -914,9 +914,9 @@
    ]
   },
   "FST-999-00112": {
-   "ew": 3.04,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
-   "tpm": -0.8,
+   "ew": 2.95,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -1.0%/mo \u2192 projected -2.8%",
+   "tpm": -1.0,
    "lpo": 4.0,
    "lpod": "29/04/2025",
    "avg180": 3.0,
@@ -936,9 +936,9 @@
    ]
   },
   "FST-999-00119": {
-   "ew": 0.47,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -3.1%/mo \u2192 projected -6.7%",
-   "tpm": -2.8,
+   "ew": 0.49,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -1.1%/mo \u2192 projected -2.4%",
+   "tpm": -1.0,
    "lpo": 0.5,
    "lpod": "27/05/2025",
    "avg180": 0.5,
@@ -958,9 +958,9 @@
    ]
   },
   "FST-999-00121": {
-   "ew": 0.48,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -3.0%/mo \u2192 projected -6.6%",
-   "tpm": -2.7,
+   "ew": 0.5,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
+   "tpm": -0.9,
    "lpo": 0.5,
    "lpod": "27/05/2025",
    "avg180": 0.5,
@@ -980,9 +980,9 @@
    ]
   },
   "FST-999-00251": {
-   "ew": 0.5,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -2.9%/mo \u2192 projected -6.4%",
-   "tpm": -2.6,
+   "ew": 0.51,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -1.2%/mo \u2192 projected -2.8%",
+   "tpm": -1.2,
    "lpo": 0.5,
    "lpod": "27/05/2025",
    "avg180": 0.5,
@@ -1024,9 +1024,9 @@
    ]
   },
   "FST-999-00532": {
-   "ew": 2.54,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -1.7%/mo \u2192 projected -5.0%",
-   "tpm": -1.6,
+   "ew": 2.53,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -1.8%/mo \u2192 projected -5.3%",
+   "tpm": -1.7,
    "lpo": 2.6,
    "lpod": "27/05/2025",
    "avg180": 2.6,
@@ -1051,13 +1051,13 @@
    ]
   },
   "FST-999-00644": {
-   "ew": 0.96,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -7.2%",
-   "tpm": -2.1,
+   "ew": 0.94,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -3.4%/mo \u2192 projected -10.0%",
+   "tpm": -2.9,
    "lpo": 0.9,
    "lpod": "27/05/2025",
    "avg180": 0.9,
-   "avg12": 0.95,
+   "avg12": 0.9,
    "npo": 13,
    "vend": [
     {
@@ -1073,13 +1073,13 @@
    ]
   },
   "FST-999-00647": {
-   "ew": 2.45,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 2.6,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 2.6,
    "lpod": "2026-04-14",
    "avg180": null,
-   "avg12": 2.3,
+   "avg12": 2.6,
    "npo": 4,
    "vend": [
     {
@@ -1095,13 +1095,13 @@
    ]
   },
   "FST-999-00648": {
-   "ew": 1.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 1.07,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 1.0,
+   "avg12": null,
    "npo": 2,
    "vend": [
     {
@@ -1117,9 +1117,9 @@
    ]
   },
   "FST-999-00788": {
-   "ew": 1.17,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -4.3%/mo \u2192 projected -10.0%",
-   "tpm": -3.7,
+   "ew": 1.18,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -7.1%/mo \u2192 projected -10.0%",
+   "tpm": -5.8,
    "lpo": 1.2,
    "lpod": "2026-11-05",
    "avg180": 1.2,
@@ -1139,9 +1139,9 @@
    ]
   },
   "FST-999-00076": {
-   "ew": 9.49,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
-   "tpm": 0.1,
+   "ew": 9.5,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 11.11,
    "lpod": "30/05/2025",
    "avg180": 10.0,
@@ -1156,9 +1156,9 @@
    ]
   },
   "FST-999-00077": {
-   "ew": 9.11,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
-   "tpm": -0.6,
+   "ew": 8.22,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -1.2%/mo \u2192 projected -10.0%",
+   "tpm": -1.2,
    "lpo": 10.1,
    "lpod": "30/05/2025",
    "avg180": 9.95,
@@ -1173,13 +1173,13 @@
    ]
   },
   "FST-999-00190": {
-   "ew": 15.41,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 15.5,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 15.5,
    "lpod": "2026-03-04",
    "avg180": null,
-   "avg12": 15.36,
+   "avg12": 15.5,
    "npo": 4,
    "vend": [
     {
@@ -1190,13 +1190,13 @@
    ]
   },
   "FST-999-00235": {
-   "ew": 39.12,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 39.26,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
+   "tpm": 0.7,
    "lpo": 35.36,
    "lpod": "30/05/2025",
    "avg180": 35.0,
-   "avg12": 35.18,
+   "avg12": 35.36,
    "npo": 18,
    "vend": [
     {
@@ -1212,9 +1212,9 @@
    ]
   },
   "FST-999-00411": {
-   "ew": 5.71,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.6%/mo \u2192 projected -5.8%",
-   "tpm": -1.4,
+   "ew": 5.48,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -3.1%/mo \u2192 projected -10.0%",
+   "tpm": -2.7,
    "lpo": 6.0,
    "lpod": "22/05/2025",
    "avg180": 6.0,
@@ -1234,13 +1234,13 @@
    ]
   },
   "FST-999-00646": {
-   "ew": 39.43,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 39.61,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 30.31,
    "lpod": "30/05/2025",
    "avg180": 30.16,
-   "avg12": 35.02,
+   "avg12": 39.5,
    "npo": 16,
    "vend": [
     {
@@ -1251,9 +1251,9 @@
    ]
   },
   "FST-999-00677": {
-   "ew": 23.89,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +4.7%",
-   "tpm": 2.5,
+   "ew": 23.87,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +4.0%",
+   "tpm": 2.0,
    "lpo": 16.12,
    "lpod": "30/05/2025",
    "avg180": 23.0,
@@ -1273,8 +1273,8 @@
    ]
   },
   "FST-999-00738": {
-   "ew": 9.82,
-   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.1%",
+   "ew": 9.84,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.3%",
    "tpm": 1.2,
    "lpo": 8.5,
    "lpod": "30/05/2025",
@@ -1290,13 +1290,13 @@
    ]
   },
   "FST-999-00799": {
-   "ew": 7.81,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 8.9,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 8.9,
    "lpod": "2026-03-04",
    "avg180": null,
-   "avg12": 7.2,
+   "avg12": 8.9,
    "npo": 6,
    "vend": [
     {
@@ -1307,13 +1307,13 @@
    ]
   },
   "FST-999-00800": {
-   "ew": 18.54,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 19.5,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 19.5,
    "lpod": "2026-03-04",
    "avg180": null,
-   "avg12": 18.0,
+   "avg12": 19.5,
    "npo": 6,
    "vend": [
     {
@@ -1325,8 +1325,8 @@
   },
   "INS-666-00263": {
    "ew": 13.2,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 13.2,
    "lpod": "2026-08-03",
    "avg180": 13.2,
@@ -1342,8 +1342,8 @@
   },
   "INS-666-00264": {
    "ew": 17.6,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 17.6,
    "lpod": "2026-08-03",
    "avg180": 17.6,
@@ -1359,8 +1359,8 @@
   },
   "INS-666-00265": {
    "ew": 13.31,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 13.31,
    "lpod": "2026-08-03",
    "avg180": 13.31,
@@ -1376,8 +1376,8 @@
   },
   "INS-666-00266": {
    "ew": 14.52,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 14.52,
    "lpod": "2026-08-03",
    "avg180": 14.52,
@@ -1398,7 +1398,7 @@
   },
   "INS-666-00269": {
    "ew": 22.99,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 22.99,
    "lpod": "2026-03-04",
@@ -1415,7 +1415,7 @@
   },
   "INS-666-00270": {
    "ew": 29.04,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 29.04,
    "lpod": "2026-03-04",
@@ -1432,7 +1432,7 @@
   },
   "FST-999-00081": {
    "ew": 8.0,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 8.0,
    "lpod": "27/05/2025",
@@ -1465,9 +1465,9 @@
    ]
   },
   "INS-666-00032": {
-   "ew": 15.3,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +7.6%/mo \u2192 projected +10.0%",
-   "tpm": 11.6,
+   "ew": 15.59,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +7.7%/mo \u2192 projected +10.0%",
+   "tpm": 11.5,
    "lpo": 16.7,
    "lpod": "2026-11-03",
    "avg180": 16.7,
@@ -1487,9 +1487,9 @@
    ]
   },
   "INS-666-00047": {
-   "ew": 7.01,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, 2 outlier(s) dropped",
-   "tpm": 1.0,
+   "ew": 7.68,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, 2 outlier(s) dropped, trend +1.9%/mo \u2192 projected +10.0%",
+   "tpm": 1.9,
    "lpo": 18.4,
    "lpod": "2026-11-03",
    "avg180": 18.4,
@@ -1509,9 +1509,9 @@
    ]
   },
   "INS-666-00049": {
-   "ew": 22.7,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +7.7%/mo \u2192 projected +10.0%",
-   "tpm": 11.9,
+   "ew": 23.12,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +7.9%/mo \u2192 projected +10.0%",
+   "tpm": 11.8,
    "lpo": 24.8,
    "lpod": "2026-11-03",
    "avg180": 24.8,
@@ -1531,8 +1531,8 @@
    ]
   },
   "INS-666-00050": {
-   "ew": 30.14,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +7.1%/mo \u2192 projected +10.0%",
+   "ew": 30.66,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +7.2%/mo \u2192 projected +10.0%",
    "tpm": 10.5,
    "lpo": 32.5,
    "lpod": "2026-11-03",
@@ -1553,9 +1553,9 @@
    ]
   },
   "INS-666-00052": {
-   "ew": 15.89,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +6.8%/mo \u2192 projected +10.0%",
-   "tpm": 10.2,
+   "ew": 16.15,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +7.0%/mo \u2192 projected +10.0%",
+   "tpm": 10.5,
    "lpo": 19.36,
    "lpod": "2026-11-03",
    "avg180": 19.36,
@@ -1575,13 +1575,13 @@
    ]
   },
   "INS-666-00053": {
-   "ew": 19.82,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +6.6%/mo \u2192 projected +10.0%",
+   "ew": 20.25,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +6.7%/mo \u2192 projected +10.0%",
    "tpm": 10.1,
    "lpo": 22.99,
    "lpod": "2026-11-03",
    "avg180": 22.99,
-   "avg12": 10.2,
+   "avg12": 10.27,
    "npo": 10,
    "vend": [
     {
@@ -1597,13 +1597,13 @@
    ]
   },
   "CU-222-00025": {
-   "ew": 260.91,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 261.94,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
+   "tpm": -0.2,
    "lpo": 184.0,
    "lpod": "27/05/2025",
    "avg180": 184.0,
-   "avg12": 234.66,
+   "avg12": 255.78,
    "npo": 16,
    "vend": [
     {
@@ -1624,13 +1624,13 @@
    ]
   },
   "CU-222-00028": {
-   "ew": 49.37,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +4.7%",
-   "tpm": 2.4,
+   "ew": 49.41,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +4.3%",
+   "tpm": 2.1,
    "lpo": 33.8,
    "lpod": "27/05/2025",
    "avg180": 45.3,
-   "avg12": 41.0,
+   "avg12": 41.67,
    "npo": 18,
    "vend": [
     {
@@ -1651,13 +1651,13 @@
    ]
   },
   "CU-222-00076": {
-   "ew": 11.84,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 12.35,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 9.5,
    "lpod": "21/01/2025",
    "avg180": 9.5,
-   "avg12": 10.15,
+   "avg12": 9.5,
    "npo": 6,
    "vend": [
     {
@@ -1673,13 +1673,13 @@
    ]
   },
   "CU-222-00077": {
-   "ew": 584.19,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +2.1%",
-   "tpm": 1.6,
+   "ew": 574.73,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 382.0,
    "lpod": "27/05/2025",
    "avg180": 382.0,
-   "avg12": 453.0,
+   "avg12": 464.42,
    "npo": 15,
    "vend": [
     {
@@ -1700,9 +1700,9 @@
    ]
   },
   "CU-222-00026": {
-   "ew": 29.57,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.6%",
-   "tpm": 1.6,
+   "ew": 29.48,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.0%",
+   "tpm": 1.3,
    "lpo": 22.6,
    "lpod": "27/05/2025",
    "avg180": 28.2,
@@ -1727,8 +1727,8 @@
    ]
   },
   "EL-777-00296": {
-   "ew": 249.52,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
+   "ew": 249.9,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
    "tpm": 0.4,
    "lpo": 250.0,
    "lpod": "2026-11-01",
@@ -1744,13 +1744,13 @@
    ]
   },
   "CC-555-00146": {
-   "ew": 103.01,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 107.53,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +4.1%",
+   "tpm": 1.1,
    "lpo": 98.0,
    "lpod": "24/04/2025",
    "avg180": 105.0,
-   "avg12": 98.0,
+   "avg12": 102.75,
    "npo": 26,
    "vend": [
     {
@@ -1771,13 +1771,13 @@
    ]
   },
   "CC-555-00147": {
-   "ew": 103.03,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 107.53,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +4.1%",
+   "tpm": 1.1,
    "lpo": 98.0,
    "lpod": "24/04/2025",
    "avg180": 105.0,
-   "avg12": 98.0,
+   "avg12": 102.75,
    "npo": 26,
    "vend": [
     {
@@ -1798,13 +1798,13 @@
    ]
   },
   "CF-555-00393": {
-   "ew": 88.63,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": 0.2,
+   "ew": 88.7,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.5,
    "lpo": 88.27,
    "lpod": "2026-11-01",
    "avg180": 88.27,
-   "avg12": 88.0,
+   "avg12": 88.27,
    "npo": 20,
    "vend": [
     {
@@ -1825,19 +1825,19 @@
    ]
   },
   "CF-555-00394": {
-   "ew": 79.4,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
+   "ew": 79.67,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 0.7,
    "lpo": 80.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 80.0,
-   "avg12": 77.5,
-   "npo": 27,
+   "avg12": 80.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 80.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -1852,19 +1852,19 @@
    ]
   },
   "CF-555-00395": {
-   "ew": 92.4,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
+   "ew": 92.67,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 0.6,
    "lpo": 93.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 93.0,
-   "avg12": 90.5,
-   "npo": 27,
+   "avg12": 93.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 93.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -1879,19 +1879,19 @@
    ]
   },
   "CF-555-00396": {
-   "ew": 97.4,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 97.67,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
+   "tpm": 0.5,
    "lpo": 98.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 98.0,
-   "avg12": 95.5,
-   "npo": 27,
+   "avg12": 98.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 98.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -1906,8 +1906,8 @@
    ]
   },
   "ANG-000-00053": {
-   "ew": 209.17,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
+   "ew": 209.68,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 1.0,
    "lpo": 193.0,
    "lpod": "29/04/2025",
@@ -1923,8 +1923,8 @@
    ]
   },
   "ANG-000-00063": {
-   "ew": 720.19,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
+   "ew": 720.8,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
    "tpm": 0.3,
    "lpo": 722.0,
    "lpod": "2026-11-01",
@@ -1940,13 +1940,13 @@
    ]
   },
   "ANG-000-00030": {
-   "ew": 265.62,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": 0.3,
+   "ew": 266.04,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.4,
    "lpo": 266.94,
    "lpod": "2026-11-01",
    "avg180": 266.94,
-   "avg12": 258.0,
+   "avg12": 262.47,
    "npo": 22,
    "vend": [
     {
@@ -1957,9 +1957,9 @@
    ]
   },
   "ANG-000-00027": {
-   "ew": 29.06,
-   "ewb": "age-weighted avg of 34 PO(s), half-life 90d",
-   "tpm": 0.9,
+   "ew": 29.09,
+   "ewb": "age-weighted avg of 31 PO(s), half-life 90d",
+   "tpm": 1.0,
    "lpo": 27.0,
    "lpod": "29/04/2025",
    "avg180": 29.5,
@@ -1974,9 +1974,9 @@
    ]
   },
   "INS-666-00075": {
-   "ew": 191.15,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
-   "tpm": 0.5,
+   "ew": 191.2,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 190.0,
    "lpod": "28/04/2025",
    "avg180": 195.0,
@@ -1991,9 +1991,9 @@
    ]
   },
   "PNR-202-00010": {
-   "ew": 1.85,
-   "ewb": "age-weighted avg of 19 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 1.91,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +2.8%",
+   "tpm": 1.1,
    "lpo": 1.96,
    "lpod": "2026-11-01",
    "avg180": 1.96,
@@ -2009,7 +2009,7 @@
   },
   "ANG-000-00034": {
    "ew": 67.0,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 67.0,
    "lpod": "2026-01-10",
@@ -2025,9 +2025,9 @@
    ]
   },
   "TMP-000-00086": {
-   "ew": 4.63,
-   "ewb": "age-weighted avg of 19 PO(s), half-life 90d, trend -5.1%/mo \u2192 projected -10.0%",
-   "tpm": -4.5,
+   "ew": 4.57,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend -5.6%/mo \u2192 projected -10.0%",
+   "tpm": -4.9,
    "lpo": 4.0,
    "lpod": "2026-11-01",
    "avg180": 4.0,
@@ -2043,8 +2043,8 @@
   },
   "TMP-000-00135": {
    "ew": 2.1,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, 3 outlier(s) dropped, trend +1.6%/mo \u2192 projected +9.0%",
-   "tpm": 1.7,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, 3 outlier(s) dropped, trend +1.5%/mo \u2192 projected +7.6%",
+   "tpm": 1.6,
    "lpo": 2.0,
    "lpod": "2026-11-01",
    "avg180": 1.29,
@@ -2086,8 +2086,8 @@
    ]
   },
   "CMP-444-00472": {
-   "ew": 12.54,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +6.4%",
+   "ew": 12.58,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +5.9%",
    "tpm": 1.9,
    "lpo": 12.0,
    "lpod": "2026-11-01",
@@ -2108,9 +2108,9 @@
    ]
   },
   "CC-555-00148": {
-   "ew": 195.05,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -1.4%/mo \u2192 projected -6.4%",
-   "tpm": -1.3,
+   "ew": 194.29,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.4%/mo \u2192 projected -5.5%",
+   "tpm": -1.4,
    "lpo": 257.0,
    "lpod": "24/04/2025",
    "avg180": 204.0,
@@ -2135,9 +2135,9 @@
    ]
   },
   "CC-555-00149": {
-   "ew": 188.51,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -1.7%/mo \u2192 projected -7.8%",
-   "tpm": -1.6,
+   "ew": 187.32,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.8%/mo \u2192 projected -6.9%",
+   "tpm": -1.7,
    "lpo": 257.0,
    "lpod": "24/04/2025",
    "avg180": 204.0,
@@ -2162,13 +2162,13 @@
    ]
   },
   "CF-555-00397": {
-   "ew": 124.48,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": -0.2,
+   "ew": 124.01,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.3,
    "lpo": 123.19,
    "lpod": "2026-11-01",
    "avg180": 123.19,
-   "avg12": 126.5,
+   "avg12": 123.19,
    "npo": 21,
    "vend": [
     {
@@ -2189,19 +2189,19 @@
    ]
   },
   "CF-555-00398": {
-   "ew": 48.64,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
-   "tpm": 0.7,
+   "ew": 48.8,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 49.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 49.0,
-   "avg12": 47.5,
-   "npo": 27,
+   "avg12": 49.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 49.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -2216,19 +2216,19 @@
    ]
   },
   "CF-555-00399": {
-   "ew": 83.52,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
+   "ew": 83.74,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 0.5,
    "lpo": 84.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 84.0,
-   "avg12": 82.0,
-   "npo": 27,
+   "avg12": 84.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 84.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -2243,19 +2243,19 @@
    ]
   },
   "CF-555-00400": {
-   "ew": 71.52,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d",
+   "ew": 71.74,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
    "tpm": 0.6,
    "lpo": 72.0,
-   "lpod": "2026-11-01",
+   "lpod": "2026-11-24",
    "avg180": 72.0,
-   "avg12": 70.0,
-   "npo": 27,
+   "avg12": 72.0,
+   "npo": 28,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 72.0,
-     "d": "2026-11-01"
+     "d": "2026-11-24"
     },
     {
      "n": "VISHAKHA INDUSTRIES",
@@ -2270,13 +2270,13 @@
    ]
   },
   "CMP-444-00432": {
-   "ew": 20.88,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +2.7%/mo \u2192 projected +7.9%",
-   "tpm": 3.0,
+   "ew": 21.08,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +7.5%",
+   "tpm": 3.1,
    "lpo": 20.0,
    "lpod": "2026-11-01",
    "avg180": 20.0,
-   "avg12": 15.0,
+   "avg12": 20.0,
    "npo": 14,
    "vend": [
     {
@@ -2292,8 +2292,8 @@
    ]
   },
   "INS-666-00166": {
-   "ew": 1591.19,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
+   "ew": 1590.69,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": -0.1,
    "lpo": 1600.0,
    "lpod": "31/03/2025",
@@ -2319,13 +2319,13 @@
    ]
   },
   "INS-666-00223": {
-   "ew": 306.36,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
-   "tpm": 0.6,
+   "ew": 307.44,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 310.0,
    "lpod": "2026-09-25",
    "avg180": 310.0,
-   "avg12": 295.0,
+   "avg12": 300.0,
    "npo": 9,
    "vend": [
     {
@@ -2412,13 +2412,13 @@
    ]
   },
   "SER-SOF-00001": {
-   "ew": 110592.41,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, 14 outlier(s) dropped, trend -2.7%/mo \u2192 projected -10.0%",
-   "tpm": -2.7,
+   "ew": 151919.75,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, 5 outlier(s) dropped, trend +2.3%/mo \u2192 projected +10.0%",
+   "tpm": 2.3,
    "lpo": 360000.0,
    "lpod": "2026-10-13",
-   "avg180": 112500.0,
-   "avg12": 100000.0,
+   "avg180": 100000.0,
+   "avg12": 130000.0,
    "npo": 33,
    "vend": [
     {
@@ -2439,15 +2439,20 @@
    ]
   },
   "SER-R&M-00001": {
-   "ew": 1358.35,
-   "ewb": "age-weighted avg of 61 PO(s), half-life 90d, 86 outlier(s) dropped, trend +2.5%/mo \u2192 projected +5.3%",
-   "tpm": 2.7,
-   "lpo": 246.61,
-   "lpod": "2026-11-18",
-   "avg180": 1936.01,
-   "avg12": 1155.0,
-   "npo": 162,
+   "ew": 1563.05,
+   "ewb": "age-weighted avg of 55 PO(s), half-life 90d, 88 outlier(s) dropped",
+   "tpm": -0.7,
+   "lpo": 3500.0,
+   "lpod": "2026-11-26",
+   "avg180": 2100.0,
+   "avg12": 1357.63,
+   "npo": 163,
    "vend": [
+    {
+     "n": "DARSHAN ENTERPRISES",
+     "p": 3500.0,
+     "d": "2026-11-26"
+    },
     {
      "n": "SURYA POWER SERVICES",
      "p": 246.61,
@@ -2457,11 +2462,6 @@
      "n": "SRI VARDHAN INDUSTRIES",
      "p": 9000.0,
      "d": "2026-11-11"
-    },
-    {
-     "n": "PENTAGON PRECISION TOOLING",
-     "p": 2127.0,
-     "d": "2026-11-06"
     }
    ]
   },
@@ -2544,15 +2544,20 @@
    ]
   },
   "SER-CON-00006": {
-   "ew": 1022.92,
-   "ewb": "age-weighted avg of 94 PO(s), half-life 90d, 76 outlier(s) dropped, trend -5.4%/mo \u2192 projected -10.0%",
-   "tpm": -5.0,
-   "lpo": 15000.0,
-   "lpod": "2026-09-01",
+   "ew": 1040.54,
+   "ewb": "age-weighted avg of 95 PO(s), half-life 90d, 77 outlier(s) dropped, trend -4.4%/mo \u2192 projected -10.0%",
+   "tpm": -4.1,
+   "lpo": 5000.0,
+   "lpod": "2026-11-28",
    "avg180": 1000.0,
    "avg12": 1000.0,
-   "npo": 175,
+   "npo": 177,
    "vend": [
+    {
+     "n": "VIJAY ASSOCIATES",
+     "p": 5000.0,
+     "d": "2026-11-28"
+    },
     {
      "n": "SGS INDIA PRIVATE LIMITED",
      "p": 15000.0,
@@ -2562,28 +2567,23 @@
      "n": "PIBCO LIMITED (R&D CENTRE)",
      "p": 12000.0,
      "d": "2026-08-24"
-    },
-    {
-     "n": "Envitest Laboratories Private Limited",
-     "p": 12600.0,
-     "d": "2026-08-22"
     }
    ]
   },
   "SER-CON-00007": {
-   "ew": 44328.24,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d, 2 outlier(s) dropped",
-   "tpm": null,
-   "lpo": 195000.0,
-   "lpod": "2026-02-14",
-   "avg180": null,
-   "avg12": 44350.0,
-   "npo": 10,
+   "ew": 30875.63,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, 2 outlier(s) dropped, trend -4.4%/mo \u2192 projected -4.5%",
+   "tpm": -3.7,
+   "lpo": 41500.0,
+   "lpod": "2026-11-28",
+   "avg180": 31019.0,
+   "avg12": 40100.0,
+   "npo": 12,
    "vend": [
     {
      "n": "Space Storage Solutions Pvt ltd",
-     "p": 38700.0,
-     "d": "2026-02-14"
+     "p": 41500.0,
+     "d": "2026-11-28"
     },
     {
      "n": "S. V. Electrical & Engineering Works",
@@ -2598,42 +2598,47 @@
    ]
   },
   "SER-TPT-00001": {
-   "ew": 1464.74,
-   "ewb": "age-weighted avg of 282 PO(s), half-life 90d, 254 outlier(s) dropped",
-   "tpm": 0.7,
-   "lpo": 2248.0,
-   "lpod": "2026-11-20",
+   "ew": 1598.3,
+   "ewb": "age-weighted avg of 289 PO(s), half-life 90d, 256 outlier(s) dropped, trend +1.5%/mo \u2192 projected +4.4%",
+   "tpm": 1.5,
+   "lpo": 980.0,
+   "lpod": "2026-11-30",
    "avg180": 1200.0,
    "avg12": 1500.0,
-   "npo": 709,
+   "npo": 733,
    "vend": [
     {
-     "n": "METALCO EXTRUSIONS GLOBAL LLP",
+     "n": "S V ELECTRONICS",
+     "p": 750.0,
+     "d": "2026-11-30"
+    },
+    {
+     "n": "CMC Manufacturing Co. Pvt. Ltd.",
+     "p": 750.0,
+     "d": "2026-11-30"
+    },
+    {
+     "n": "AAR AAR Mittal & Sons",
      "p": 1500.0,
-     "d": "2026-11-20"
-    },
-    {
-     "n": "SRI VIJAYDURGA INVESTMENTS AND AGENCIES PVT. LTD.,",
-     "p": 1800.0,
-     "d": "2026-11-20"
-    },
-    {
-     "n": "POWER EQUIPMENTS SYSTEM PRIVATE LIMITED",
-     "p": 500.0,
-     "d": "2026-11-20"
+     "d": "2026-11-30"
     }
    ]
   },
   "SER-TPT-00003": {
-   "ew": 696.29,
-   "ewb": "age-weighted avg of 31 PO(s), half-life 90d, 20 outlier(s) dropped",
-   "tpm": -0.6,
-   "lpo": 1500.0,
-   "lpod": "2026-11-17",
-   "avg180": 1500.0,
+   "ew": 761.71,
+   "ewb": "age-weighted avg of 30 PO(s), half-life 90d, 21 outlier(s) dropped, trend +2.4%/mo \u2192 projected +10.0%",
+   "tpm": 2.6,
+   "lpo": 4910.44,
+   "lpod": "2026-11-25",
+   "avg180": 2294.39,
    "avg12": 600.0,
-   "npo": 58,
+   "npo": 59,
    "vend": [
+    {
+     "n": "Agrawal Metal Works Pvt. Ltd.",
+     "p": 4910.44,
+     "d": "2026-11-25"
+    },
     {
      "n": "AAR AAR Mittal & Sons",
      "p": 1500.0,
@@ -2642,11 +2647,6 @@
     {
      "n": "JINDAL ALUMINIUM LIMITED",
      "p": 42244.8,
-     "d": "2026-11-16"
-    },
-    {
-     "n": "DEVRA OVERSEAS LLP",
-     "p": 470.0,
      "d": "2026-11-16"
     }
    ]
@@ -2728,14 +2728,14 @@
    ]
   },
   "CMP-444-00026": {
-   "ew": 293.36,
-   "ewb": "age-weighted avg of 19 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +3.0%",
+   "ew": 293.74,
+   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +2.8%",
    "tpm": 1.3,
    "lpo": 250.0,
    "lpod": "28/04/2025",
    "avg180": 290.0,
    "avg12": 290.0,
-   "npo": 25,
+   "npo": 26,
    "vend": [
     {
      "n": "MAKE IT INSULATION",
@@ -2745,7 +2745,7 @@
     {
      "n": "Vijay Trading Corporation",
      "p": 290.0,
-     "d": "2026-11-06"
+     "d": "2026-11-28"
     },
     {
      "n": "FIBERLINK COMPOSITES PRIVATE LIMITED",
@@ -2755,13 +2755,13 @@
    ]
   },
   "CMP-444-00500": {
-   "ew": 166.8,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
+   "ew": 167.28,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.7,
    "lpo": 168.0,
    "lpod": "2026-11-06",
    "avg180": 168.0,
-   "avg12": 157.0,
+   "avg12": 168.0,
    "npo": 12,
    "vend": [
     {
@@ -2777,9 +2777,9 @@
    ]
   },
   "CH-303-00001": {
-   "ew": 749.36,
-   "ewb": "age-weighted avg of 20 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +10.0%",
-   "tpm": 2.7,
+   "ew": 753.76,
+   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +10.0%",
+   "tpm": 3.0,
    "lpo": 749.6,
    "lpod": "2026-07-08",
    "avg180": 749.6,
@@ -2804,9 +2804,9 @@
    ]
   },
   "CH-303-00014": {
-   "ew": 475.14,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +10.0%",
-   "tpm": 2.2,
+   "ew": 483.39,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +10.0%",
+   "tpm": 2.4,
    "lpo": 472.85,
    "lpod": "2026-09-16",
    "avg180": 472.85,
@@ -2882,9 +2882,9 @@
    ]
   },
   "PRD-SPL-00028": {
-   "ew": 70.01,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
-   "tpm": 1.0,
+   "ew": 70.11,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 65.0,
    "lpod": "2026-11-14",
    "avg180": 65.0,
@@ -2909,8 +2909,8 @@
    ]
   },
   "CMP-444-00024": {
-   "ew": 366.56,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +3.4%",
+   "ew": 368.4,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +4.0%",
    "tpm": 2.4,
    "lpo": 325.0,
    "lpod": "2026-11-06",
@@ -2941,7 +2941,7 @@
    "tpm": 9.1,
    "lpo": 30.0,
    "lpod": "2026-08-12",
-   "avg180": 13.0,
+   "avg180": 21.5,
    "avg12": 13.0,
    "npo": 8,
    "vend": [
@@ -2963,8 +2963,8 @@
    ]
   },
   "PRD-SPL-00125": {
-   "ew": 30.44,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.7%/mo \u2192 projected -7.5%",
+   "ew": 30.32,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.7%/mo \u2192 projected -7.9%",
    "tpm": -1.7,
    "lpo": 38.0,
    "lpod": "2026-09-25",
@@ -3106,8 +3106,8 @@
   },
   "FST-999-00044": {
    "ew": 0.74,
-   "ewb": "age-weighted avg of 30 PO(s), half-life 90d",
-   "tpm": -0.3,
+   "ewb": "age-weighted avg of 27 PO(s), half-life 90d",
+   "tpm": -0.6,
    "lpo": 0.7,
    "lpod": "29/04/2025",
    "avg180": 0.7,
@@ -3132,13 +3132,13 @@
    ]
   },
   "FST-999-00045": {
-   "ew": 0.41,
-   "ewb": "age-weighted avg of 24 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +10.0%",
-   "tpm": 3.2,
+   "ew": 0.42,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d, trend +2.7%/mo \u2192 projected +10.0%",
+   "tpm": 3.0,
    "lpo": 0.26,
    "lpod": "29/04/2025",
    "avg180": 0.39,
-   "avg12": 0.32,
+   "avg12": 0.33,
    "npo": 50,
    "vend": [
     {
@@ -3181,9 +3181,9 @@
    ]
   },
   "FST-999-00607": {
-   "ew": 15.08,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +4.8%",
-   "tpm": 1.5,
+   "ew": 14.97,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +3.3%",
+   "tpm": 1.1,
    "lpo": 14.5,
    "lpod": "2026-11-01",
    "avg180": 14.5,
@@ -3199,8 +3199,8 @@
   },
   "FST-999-00611": {
    "ew": 0.88,
-   "ewb": "age-weighted avg of 24 PO(s), half-life 90d",
-   "tpm": 0.2,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d",
+   "tpm": 0.3,
    "lpo": 0.88,
    "lpod": "2026-11-01",
    "avg180": 0.88,
@@ -3225,13 +3225,13 @@
    ]
   },
   "AL-222-00179": {
-   "ew": 463.3,
-   "ewb": "age-weighted avg of 24 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +10.0%",
-   "tpm": 2.5,
+   "ew": 459.13,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +8.3%",
+   "tpm": 2.0,
    "lpo": 425.0,
    "lpod": "2026-11-01",
    "avg180": 435.8,
-   "avg12": 411.62,
+   "avg12": 425.0,
    "npo": 36,
    "vend": [
     {
@@ -3252,9 +3252,9 @@
    ]
   },
   "ANG-000-00071": {
-   "ew": 689.32,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +4.8%",
-   "tpm": 1.3,
+   "ew": 692.24,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +4.5%",
+   "tpm": 1.4,
    "lpo": 684.0,
    "lpod": "2026-11-01",
    "avg180": 684.0,
@@ -3269,9 +3269,9 @@
    ]
   },
   "ANG-000-00072": {
-   "ew": 599.69,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +4.8%",
-   "tpm": 1.3,
+   "ew": 602.26,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +4.5%",
+   "tpm": 1.4,
    "lpo": 595.0,
    "lpod": "2026-11-01",
    "avg180": 595.0,
@@ -3524,13 +3524,13 @@
    ]
   },
   "CMP-444-00288": {
-   "ew": 166.99,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ew": 167.4,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
    "tpm": 0.7,
    "lpo": 157.0,
    "lpod": "28/04/2025",
    "avg180": 168.0,
-   "avg12": 157.0,
+   "avg12": 168.0,
    "npo": 14,
    "vend": [
     {
@@ -3924,12 +3924,12 @@
   },
   "FST-999-00012": {
    "ew": 0.62,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend -2.2%/mo \u2192 projected -5.9%",
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -2.2%/mo \u2192 projected -6.2%",
    "tpm": -2.0,
    "lpo": 0.8,
    "lpod": "29/04/2025",
    "avg180": 0.6,
-   "avg12": 0.7,
+   "avg12": 0.6,
    "npo": 17,
    "vend": [
     {
@@ -3946,8 +3946,8 @@
   },
   "FST-999-00013": {
    "ew": 1.2,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
-   "tpm": -0.8,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
+   "tpm": -0.9,
    "lpo": 1.2,
    "lpod": "29/04/2025",
    "avg180": 1.2,
@@ -3990,7 +3990,7 @@
   },
   "FST-999-00018": {
    "ew": 1.0,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 0.6,
    "lpod": "29/04/2025",
@@ -4011,9 +4011,9 @@
    ]
   },
   "FST-999-00020": {
-   "ew": 1.01,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.3%",
-   "tpm": 1.3,
+   "ew": 1.02,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.1%",
+   "tpm": 1.7,
    "lpo": 0.7,
    "lpod": "29/04/2025",
    "avg180": 1.0,
@@ -4051,8 +4051,8 @@
   },
   "FST-999-00101": {
    "ew": 0.82,
-   "ewb": "age-weighted avg of 14 PO(s), half-life 90d",
-   "tpm": -0.7,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
+   "tpm": -0.8,
    "lpo": 0.8,
    "lpod": "29/04/2025",
    "avg180": 0.85,
@@ -4073,8 +4073,8 @@
   },
   "FST-999-00102": {
    "ew": 0.57,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": -0.3,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
+   "tpm": -0.2,
    "lpo": 0.4,
    "lpod": "29/04/2025",
    "avg180": 0.6,
@@ -4240,9 +4240,9 @@
    ]
   },
   "FST-999-00014": {
-   "ew": 1.82,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
-   "tpm": -0.8,
+   "ew": 1.78,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -1.1%/mo \u2192 projected -2.3%",
+   "tpm": -1.0,
    "lpo": 1.3,
    "lpod": "29/04/2025",
    "avg180": 1.8,
@@ -4262,8 +4262,8 @@
    ]
   },
   "FST-999-00056": {
-   "ew": 1.49,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.3%/mo \u2192 projected -2.7%",
+   "ew": 1.48,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.3%/mo \u2192 projected -3.0%",
    "tpm": -1.2,
    "lpo": 2.0,
    "lpod": "29/04/2025",
@@ -4430,8 +4430,8 @@
    ]
   },
   "PNR-202-00031": {
-   "ew": 1.26,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +4.9%",
+   "ew": 1.27,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +5.2%",
    "tpm": 1.4,
    "lpo": 1.1,
    "lpod": "28/04/2025",
@@ -4939,8 +4939,8 @@
    ]
   },
   "EL-777-00164": {
-   "ew": 852.23,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +7.3%",
+   "ew": 857.03,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +7.9%",
    "tpm": 2.7,
    "lpo": 550.0,
    "lpod": "25/06/2025",
@@ -5205,7 +5205,7 @@
   },
   "EN-888-00548": {
    "ew": 1.3,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.3,
    "lpod": "24/07/2025",
@@ -5221,8 +5221,8 @@
    ]
   },
   "EN-888-00775": {
-   "ew": 117.66,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 120.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 80.0,
    "lpod": "24/07/2025",
@@ -5244,7 +5244,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.17,
-   "avg12": 0.2,
+   "avg12": 0.17,
    "npo": 3,
    "vend": [
     {
@@ -5261,7 +5261,7 @@
    "lpo": 1.3,
    "lpod": "24/07/2025",
    "avg180": 0.95,
-   "avg12": 1.3,
+   "avg12": 0.95,
    "npo": 3,
    "vend": [
     {
@@ -5289,9 +5289,9 @@
    ]
   },
   "TMP-000-00358": {
-   "ew": 199.09,
-   "ewb": "age-weighted avg of 14 PO(s), half-life 90d",
-   "tpm": -0.0,
+   "ew": 199.08,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 220.08,
    "lpod": "31/05/2025",
    "avg180": 200.0,
@@ -5311,13 +5311,13 @@
    ]
   },
   "TMP-000-00442": {
-   "ew": 15.29,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 15.18,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 12.8,
    "lpod": "31/05/2025",
    "avg180": 13.9,
-   "avg12": 15.5,
+   "avg12": 15.0,
    "npo": 6,
    "vend": [
     {
@@ -5350,14 +5350,14 @@
    ]
   },
   "MFS-111-00122": {
-   "ew": 1918.04,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +2.4%",
-   "tpm": 1.1,
+   "ew": 1874.37,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d",
+   "tpm": 0.9,
    "lpo": 3200.0,
    "lpod": "28/05/2025",
    "avg180": 1875.0,
    "avg12": 1875.0,
-   "npo": 15,
+   "npo": 16,
    "vend": [
     {
      "n": "KINZOKI ENGINEERING PRIVATE LIMITED",
@@ -5367,7 +5367,7 @@
     {
      "n": "SOLID SYSTEMS",
      "p": 1875.0,
-     "d": "2026-11-23"
+     "d": "2026-11-24"
     }
    ]
   },
@@ -5443,8 +5443,8 @@
    ]
   },
   "CU-222-00362": {
-   "ew": 186.07,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -4.6%/mo \u2192 projected -5.3%",
+   "ew": 184.01,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -4.6%/mo \u2192 projected -6.4%",
    "tpm": -4.5,
    "lpo": 135.0,
    "lpod": "23/05/2025",
@@ -5524,8 +5524,8 @@
    ]
   },
   "CU-222-00295": {
-   "ew": 158.74,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +6.5%",
+   "ew": 159.84,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +7.2%",
    "tpm": 3.3,
    "lpo": 112.0,
    "lpod": "23/05/2025",
@@ -5843,9 +5843,9 @@
    ]
   },
   "INS-666-00167": {
-   "ew": 1591.31,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
-   "tpm": -0.1,
+   "ew": 1590.83,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": -0.0,
    "lpo": 1600.0,
    "lpod": "31/03/2025",
    "avg180": 1600.0,
@@ -5921,8 +5921,8 @@
    ]
   },
   "HNT-707-00044": {
-   "ew": 3440.42,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -5.2%",
+   "ew": 3417.86,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -5.8%",
    "tpm": -2.4,
    "lpo": 4600.0,
    "lpod": "27/05/2025",
@@ -6104,8 +6104,8 @@
    ]
   },
   "FST-999-00150": {
-   "ew": 4.04,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.4%",
+   "ew": 4.05,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.7%",
    "tpm": 1.3,
    "lpo": 2.0,
    "lpod": "27/05/2025",
@@ -6197,13 +6197,13 @@
    ]
   },
   "FST-999-00412": {
-   "ew": 64.45,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +2.8%",
-   "tpm": 1.1,
+   "ew": 63.19,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 100.0,
    "lpod": "26/05/2025",
    "avg180": 82.0,
-   "avg12": 58.3,
+   "avg12": 61.15,
    "npo": 6,
    "vend": [
     {
@@ -6329,8 +6329,8 @@
    ]
   },
   "FST-999-00496": {
-   "ew": 23.09,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +4.1%",
+   "ew": 23.22,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +4.7%",
    "tpm": 3.0,
    "lpo": 16.12,
    "lpod": "30/05/2025",
@@ -6368,8 +6368,8 @@
    ]
   },
   "EL-777-00501": {
-   "ew": 12564.16,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +5.3%",
+   "ew": 12643.21,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +6.0%",
    "tpm": 3.3,
    "lpo": 9100.0,
    "lpod": "27/05/2025",
@@ -6395,8 +6395,8 @@
    ]
   },
   "EL-777-00502": {
-   "ew": 18826.11,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.8%",
+   "ew": 18896.98,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +4.2%",
    "tpm": 1.9,
    "lpo": 15934.0,
    "lpod": "27/05/2025",
@@ -6417,8 +6417,8 @@
    ]
   },
   "EL-777-00567": {
-   "ew": 584.6,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +4.5%/mo \u2192 projected +9.2%",
+   "ew": 589.05,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +4.5%/mo \u2192 projected +10.0%",
    "tpm": 5.6,
    "lpo": 327.5,
    "lpod": "27/05/2025",
@@ -6439,8 +6439,8 @@
    ]
   },
   "EL-777-00581": {
-   "ew": 4720.29,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.1%",
+   "ew": 4732.98,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.4%",
    "tpm": 1.3,
    "lpo": 4220.0,
    "lpod": "27/05/2025",
@@ -6495,8 +6495,8 @@
    ]
   },
   "CMP-444-00049": {
-   "ew": 402.13,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +2.6%",
+   "ew": 403.12,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +2.8%",
    "tpm": 1.2,
    "lpo": 355.0,
    "lpod": "27/05/2025",
@@ -6568,8 +6568,8 @@
    ]
   },
   "CU-222-00027": {
-   "ew": 175.05,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.3%",
+   "ew": 175.51,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.5%",
    "tpm": 1.2,
    "lpo": 116.7,
    "lpod": "27/05/2025",
@@ -6622,8 +6622,8 @@
    ]
   },
   "CU-222-00030": {
-   "ew": 104.48,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +1.7%",
+   "ew": 104.72,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +1.9%",
    "tpm": 1.0,
    "lpo": 77.2,
    "lpod": "27/05/2025",
@@ -6808,13 +6808,13 @@
    ]
   },
   "FST-999-00531": {
-   "ew": 1.85,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +4.7%",
-   "tpm": 1.7,
+   "ew": 1.78,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 1.5,
    "lpod": "27/05/2025",
    "avg180": 1.65,
-   "avg12": 1.5,
+   "avg12": 1.65,
    "npo": 6,
    "vend": [
     {
@@ -6940,8 +6940,8 @@
    ]
   },
   "FST-999-00236": {
-   "ew": 68.89,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.4%",
+   "ew": 69.15,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.7%",
    "tpm": 1.9,
    "lpo": 55.0,
    "lpod": "30/05/2025",
@@ -7111,8 +7111,8 @@
    ]
   },
   "EL-777-00259": {
-   "ew": 6032.43,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +9.7%",
+   "ew": 6046.96,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +10.0%",
    "tpm": 2.8,
    "lpo": 4483.0,
    "lpod": "25/12/2024",
@@ -7445,13 +7445,13 @@
    ]
   },
   "RLY00000002": {
-   "ew": 53188.71,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
-   "tpm": -0.5,
+   "ew": 53225.32,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
+   "tpm": -0.8,
    "lpo": 50000.0,
    "lpod": "27/05/2025",
    "avg180": 52500.0,
-   "avg12": 52500.0,
+   "avg12": 54000.0,
    "npo": 8,
    "vend": [
     {
@@ -7484,8 +7484,8 @@
    ]
   },
   "FST-999-00105": {
-   "ew": 1.95,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -4.5%",
+   "ew": 1.94,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -5.1%",
    "tpm": -2.1,
    "lpo": 2.0,
    "lpod": "27/05/2025",
@@ -7507,7 +7507,7 @@
   },
   "FST-999-00120": {
    "ew": 0.38,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -5.0%",
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -5.6%",
    "tpm": -2.1,
    "lpo": 0.4,
    "lpod": "27/05/2025",
@@ -7551,7 +7551,7 @@
   },
   "FST-999-00176": {
    "ew": 0.38,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend -2.5%/mo \u2192 projected -5.4%",
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend -2.5%/mo \u2192 projected -6.0%",
    "tpm": -2.3,
    "lpo": 0.4,
    "lpod": "27/05/2025",
@@ -7799,14 +7799,14 @@
    ]
   },
   "INS-666-00084": {
-   "ew": 1650.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 1575.02,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1600.0,
    "lpod": "21/07/2025",
-   "avg180": 1600.0,
-   "avg12": 1650.0,
-   "npo": 4,
+   "avg180": 1580.0,
+   "avg12": 1625.0,
+   "npo": 5,
    "vend": [
     {
      "n": "Star Enterprises",
@@ -7814,14 +7814,14 @@
      "d": "21/07/2025"
     },
     {
+     "n": "CG ADHESIVE PRODUCTS LIMITED",
+     "p": 1560.0,
+     "d": "2026-11-26"
+    },
+    {
      "n": "BEICO INDUSTRIES PRIVATE  LIMITED",
      "p": 1650.0,
      "d": "2026-02-24"
-    },
-    {
-     "n": "Ganapathy Industries",
-     "p": 1875.0,
-     "d": "2025-10-14"
     }
    ]
   },
@@ -7844,8 +7844,8 @@
   },
   "PKG-000-00131": {
    "ew": 5000.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 5000.0,
    "lpod": "25/06/2025",
    "avg180": 5000.0,
@@ -7882,7 +7882,7 @@
    "tpm": null,
    "lpo": 100.0,
    "lpod": "21/07/2025",
-   "avg180": 123.0,
+   "avg180": 100.0,
    "avg12": 146.0,
    "npo": 3,
    "vend": [
@@ -8055,14 +8055,14 @@
    ]
   },
   "FST-999-00753": {
-   "ew": 8.0,
+   "ew": 10.5,
    "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 9.5,
    "lpod": "24/07/2025",
-   "avg180": 9.5,
-   "avg12": 9.5,
-   "npo": 2,
+   "avg180": 10.0,
+   "avg12": 10.0,
+   "npo": 3,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
@@ -8209,7 +8209,7 @@
   },
   "EN-888-00414": {
    "ew": 0.5,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.5,
    "lpod": "24/07/2025",
@@ -8226,7 +8226,7 @@
   },
   "EN-888-00416": {
    "ew": 0.5,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.5,
    "lpod": "24/07/2025",
@@ -8277,7 +8277,7 @@
   },
   "EN-888-00539": {
    "ew": 0.9,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.9,
    "lpod": "24/07/2025",
@@ -8345,7 +8345,7 @@
   },
   "EN-888-00543": {
    "ew": 6.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 6.0,
    "lpod": "24/07/2025",
@@ -8384,7 +8384,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.14,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -8396,7 +8396,7 @@
   },
   "EN-888-00549": {
    "ew": 0.9,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.9,
    "lpod": "24/07/2025",
@@ -8430,7 +8430,7 @@
   },
   "EN-888-00552": {
    "ew": 1.9,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.9,
    "lpod": "24/07/2025",
@@ -8565,13 +8565,13 @@
    ]
   },
   "EN-888-00756": {
-   "ew": 0.47,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 0.4,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.5,
    "lpod": "24/07/2025",
    "avg180": 0.95,
-   "avg12": 1.5,
+   "avg12": 0.95,
    "npo": 3,
    "vend": [
     {
@@ -8634,7 +8634,7 @@
   },
   "EN-888-00768": {
    "ew": 3.75,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 3.75,
    "lpod": "24/07/2025",
@@ -8651,7 +8651,7 @@
   },
   "EN-888-00769": {
    "ew": 3.75,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 3.75,
    "lpod": "24/07/2025",
@@ -8707,7 +8707,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.16,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -8753,7 +8753,7 @@
   },
   "EN-888-00789": {
    "ew": 0.19,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.15,
    "lpod": "24/07/2025",
@@ -8792,12 +8792,12 @@
   },
   "EN-888-00795": {
    "ew": 2.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d, 1 outlier(s) dropped",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 1.07,
-   "avg12": 0.15,
+   "avg12": 1.07,
    "npo": 3,
    "vend": [
     {
@@ -8831,12 +8831,12 @@
   },
   "EN-888-00830": {
    "ew": 0.12,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.12,
+   "avg12": 0.14,
    "npo": 3,
    "vend": [
     {
@@ -8870,7 +8870,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.14,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -8921,7 +8921,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.12,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -8938,7 +8938,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.14,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -9006,7 +9006,7 @@
    "lpo": 0.15,
    "lpod": "24/07/2025",
    "avg180": 0.15,
-   "avg12": 0.14,
+   "avg12": 0.15,
    "npo": 2,
    "vend": [
     {
@@ -9052,7 +9052,7 @@
   },
   "EN-888-00903": {
    "ew": 1.3,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.3,
    "lpod": "24/07/2025",
@@ -9748,13 +9748,13 @@
    ]
   },
   "CMP-444-00025": {
-   "ew": 295.73,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, 1 outlier(s) dropped, trend +1.3%/mo \u2192 projected +3.4%",
-   "tpm": 1.3,
+   "ew": 296.8,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, 1 outlier(s) dropped, trend +1.3%/mo \u2192 projected +3.4%",
+   "tpm": 1.4,
    "lpo": 290.0,
    "lpod": "2026-11-06",
    "avg180": 290.0,
-   "avg12": 272.5,
+   "avg12": 290.0,
    "npo": 19,
    "vend": [
     {
@@ -9775,13 +9775,13 @@
    ]
   },
   "CMP-444-00233": {
-   "ew": 166.99,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ew": 167.4,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
    "tpm": 0.7,
    "lpo": 168.0,
    "lpod": "2026-11-06",
    "avg180": 168.0,
-   "avg12": 162.5,
+   "avg12": 168.0,
    "npo": 13,
    "vend": [
     {
@@ -9850,15 +9850,15 @@
    "ewb": "age-weighted avg of 35 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 390.0,
-   "lpod": "2026-11-11",
+   "lpod": "2026-11-24",
    "avg180": 390.0,
    "avg12": 390.0,
-   "npo": 46,
+   "npo": 47,
    "vend": [
     {
      "n": "Peenya Industrial Gases Pvt Ltd",
      "p": 390.0,
-     "d": "2026-11-11"
+     "d": "2026-11-24"
     }
    ]
   },
@@ -10017,14 +10017,14 @@
    ]
   },
   "PKG-000-00132": {
-   "ew": 4407.97,
-   "ewb": "age-weighted avg of 20 PO(s), half-life 90d",
-   "tpm": 0.5,
+   "ew": 4425.29,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 4300.0,
    "lpod": "25/06/2025",
    "avg180": 4300.0,
    "avg12": 4300.0,
-   "npo": 24,
+   "npo": 25,
    "vend": [
     {
      "n": "Sri Raghava Wood Industry",
@@ -10177,7 +10177,7 @@
   },
   "INS-666-00212": {
    "ew": 1600.0,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 1600.0,
    "lpod": "2026-03-06",
@@ -10225,13 +10225,13 @@
    ]
   },
   "SER-R&M-00003": {
-   "ew": 8000.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d, 1 outlier(s) dropped",
+   "ew": 1555.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d, 6 outlier(s) dropped",
    "tpm": null,
    "lpo": 1250.0,
    "lpod": "2025-11-26",
    "avg180": null,
-   "avg12": 4625.0,
+   "avg12": null,
    "npo": 9,
    "vend": [
     {
@@ -10269,8 +10269,8 @@
    ]
   },
   "CU-222-00039": {
-   "ew": 1538.79,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +6.5%",
+   "ew": 1544.26,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +6.9%",
    "tpm": 1.7,
    "lpo": 1011.0,
    "lpod": "31/07/2025",
@@ -10296,8 +10296,8 @@
    ]
   },
   "CU-222-00163": {
-   "ew": 1525.18,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +6.7%",
+   "ew": 1530.96,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +7.1%",
    "tpm": 1.9,
    "lpo": 1488.93,
    "lpod": "2026-10-24",
@@ -10362,14 +10362,14 @@
    ]
   },
   "PKG-000-00013": {
-   "ew": 26.35,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.1%/mo \u2192 projected +5.8%",
-   "tpm": 2.2,
+   "ew": 28.0,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +4.9%",
+   "tpm": 2.8,
    "lpo": 21.5,
    "lpod": "31/07/2025",
-   "avg180": 21.5,
+   "avg180": 25.5,
    "avg12": 21.5,
-   "npo": 10,
+   "npo": 11,
    "vend": [
     {
      "n": "FINN PACK",
@@ -10447,8 +10447,8 @@
    ]
   },
   "EL-777-00500": {
-   "ew": 6056.09,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +5.4%",
+   "ew": 6087.61,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +5.9%",
    "tpm": 2.7,
    "lpo": 4571.0,
    "lpod": "22/05/2025",
@@ -10486,8 +10486,8 @@
    ]
   },
   "EL-777-00025": {
-   "ew": 428.38,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +4.7%",
+   "ew": 429.68,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +5.0%",
    "tpm": 1.5,
    "lpo": 420.0,
    "lpod": "27/05/2025",
@@ -10693,19 +10693,19 @@
    ]
   },
   "SER-R&M-00004": {
-   "ew": 656.92,
-   "ewb": "age-weighted avg of 67 PO(s), half-life 90d, 17 outlier(s) dropped, trend +2.4%/mo \u2192 projected +8.2%",
-   "tpm": 2.5,
-   "lpo": 838.98,
-   "lpod": "2026-11-19",
+   "ew": 652.98,
+   "ewb": "age-weighted avg of 68 PO(s), half-life 90d, 17 outlier(s) dropped, trend +2.3%/mo \u2192 projected +8.0%",
+   "tpm": 2.4,
+   "lpo": 550.0,
+   "lpod": "2026-11-24",
    "avg180": 600.0,
    "avg12": 600.0,
-   "npo": 98,
+   "npo": 99,
    "vend": [
     {
      "n": "CARTRIDGE PLUS",
-     "p": 838.98,
-     "d": "2026-11-19"
+     "p": 550.0,
+     "d": "2026-11-24"
     },
     {
      "n": "JAI MARUTHI REFILLING SERVICE",
@@ -10900,7 +10900,7 @@
    "tpm": null,
    "lpo": 64000.0,
    "lpod": "2026-06-01",
-   "avg180": 64000.0,
+   "avg180": null,
    "avg12": 64000.0,
    "npo": 2,
    "vend": [
@@ -11020,18 +11020,18 @@
   },
   "PRD-SPL-00002": {
    "ew": 650.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, 2 outlier(s) dropped",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, 2 outlier(s) dropped",
    "tpm": 0.0,
    "lpo": 650.0,
-   "lpod": "2026-11-11",
+   "lpod": "2026-11-30",
    "avg180": 650.0,
    "avg12": 650.0,
-   "npo": 11,
+   "npo": 12,
    "vend": [
     {
      "n": "Peenya Industrial Gases Pvt Ltd",
      "p": 650.0,
-     "d": "2026-11-11"
+     "d": "2026-11-30"
     }
    ]
   },
@@ -11117,8 +11117,8 @@
    ]
   },
   "PNR-202-00015": {
-   "ew": 279.94,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.8%",
+   "ew": 280.91,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +4.1%",
    "tpm": 1.6,
    "lpo": 273.35,
    "lpod": "2026-11-06",
@@ -11144,8 +11144,8 @@
    ]
   },
   "PNR-202-00034": {
-   "ew": 136.63,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +4.9%",
+   "ew": 137.33,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +5.4%",
    "tpm": 2.5,
    "lpo": 133.1,
    "lpod": "2026-11-06",
@@ -11166,14 +11166,14 @@
    ]
   },
   "SER-TPT-00006": {
-   "ew": 50780.81,
-   "ewb": "age-weighted avg of 33 PO(s), half-life 90d, 17 outlier(s) dropped, trend +1.3%/mo \u2192 projected +7.0%",
+   "ew": 50017.61,
+   "ewb": "age-weighted avg of 31 PO(s), half-life 90d, 17 outlier(s) dropped, trend +1.2%/mo \u2192 projected +5.7%",
    "tpm": 1.3,
    "lpo": 209.52,
    "lpod": "2026-11-18",
-   "avg180": 45750.0,
-   "avg12": 44000.0,
-   "npo": 82,
+   "avg180": 46000.0,
+   "avg12": 44050.0,
+   "npo": 84,
    "vend": [
     {
      "n": "SURYA POWER SERVICES",
@@ -11182,7 +11182,7 @@
     },
     {
      "n": "JEET ROADLINES",
-     "p": 47000.0,
+     "p": 46000.0,
      "d": "2026-11-06"
     },
     {
@@ -11215,36 +11215,36 @@
    ]
   },
   "SER-CON-00001": {
-   "ew": 646.86,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, 113 outlier(s) dropped",
-   "tpm": -0.8,
-   "lpo": 599350.0,
-   "lpod": "2026-11-23",
-   "avg180": 36.0,
-   "avg12": 477.5,
-   "npo": 151,
+   "ew": 120.28,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, 105 outlier(s) dropped, trend -4.8%/mo \u2192 projected -10.0%",
+   "tpm": -4.6,
+   "lpo": 125.0,
+   "lpod": "2026-11-27",
+   "avg180": 35.0,
+   "avg12": 167.5,
+   "npo": 154,
    "vend": [
+    {
+     "n": "Prakash Screen Printers",
+     "p": 125.0,
+     "d": "2026-11-27"
+    },
+    {
+     "n": "Power Core Industries India Pvt. Ltd.",
+     "p": 16.0,
+     "d": "2026-11-25"
+    },
     {
      "n": "ONE DOT C",
      "p": 599350.0,
      "d": "2026-11-23"
-    },
-    {
-     "n": "MADHU INDUSTRIES",
-     "p": 3200.0,
-     "d": "2026-11-21"
-    },
-    {
-     "n": "Nicam Industries",
-     "p": 35.0,
-     "d": "2026-11-20"
     }
    ]
   },
   "CMP-444-00229": {
-   "ew": 423.57,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.5%/mo \u2192 projected +10.0%",
-   "tpm": 2.5,
+   "ew": 358.54,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -3.5%/mo \u2192 projected -10.0%",
+   "tpm": -3.4,
    "lpo": 390.0,
    "lpod": "2026-06-13",
    "avg180": 390.0,
@@ -11259,19 +11259,19 @@
    ]
   },
   "EL-777-00090": {
-   "ew": 14.76,
-   "ewb": "age-weighted avg of 20 PO(s), half-life 90d",
-   "tpm": 0.9,
+   "ew": 14.8,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 15.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-26",
    "avg180": 15.0,
    "avg12": 14.5,
-   "npo": 36,
+   "npo": 37,
    "vend": [
     {
      "n": "Industrial Electro Controls",
      "p": 15.0,
-     "d": "2026-10-05"
+     "d": "2026-11-26"
     },
     {
      "n": "ENERGY MATTERS",
@@ -11281,36 +11281,36 @@
    ]
   },
   "EL-777-00091": {
-   "ew": 7.91,
-   "ewb": "age-weighted avg of 19 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +5.3%",
-   "tpm": 1.3,
+   "ew": 7.88,
+   "ewb": "age-weighted avg of 20 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +4.4%",
+   "tpm": 1.2,
    "lpo": 7.7,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-26",
    "avg180": 7.7,
    "avg12": 7.3,
-   "npo": 35,
+   "npo": 36,
    "vend": [
     {
      "n": "Industrial Electro Controls",
      "p": 7.7,
-     "d": "2026-10-05"
+     "d": "2026-11-26"
     }
    ]
   },
   "EL-777-00092": {
-   "ew": 28.22,
-   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend +1.1%/mo \u2192 projected +4.7%",
-   "tpm": 1.1,
+   "ew": 27.07,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
+   "tpm": 1.0,
    "lpo": 27.5,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-26",
    "avg180": 27.5,
    "avg12": 26.55,
-   "npo": 26,
+   "npo": 27,
    "vend": [
     {
      "n": "Industrial Electro Controls",
      "p": 27.5,
-     "d": "2026-10-05"
+     "d": "2026-11-26"
     }
    ]
   },
@@ -11474,30 +11474,30 @@
    ]
   },
   "PKG-000-00007": {
-   "ew": 3635.57,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +3.5%/mo \u2192 projected +10.0%",
-   "tpm": 4.0,
+   "ew": 3565.8,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +3.1%/mo \u2192 projected +6.3%",
+   "tpm": 3.5,
    "lpo": 3420.0,
-   "lpod": "2026-10-06",
+   "lpod": "2026-11-26",
    "avg180": 3420.0,
-   "avg12": 2885.0,
-   "npo": 6,
+   "avg12": 3420.0,
+   "npo": 7,
    "vend": [
+    {
+     "n": "FINN PACK",
+     "p": 3420.0,
+     "d": "2026-11-26"
+    },
     {
      "n": "Shree Siddeshwara Packaging",
      "p": 3420.0,
      "d": "2026-10-06"
-    },
-    {
-     "n": "FINN PACK",
-     "p": 2350.0,
-     "d": "2025-12-23"
     }
    ]
   },
   "PKG-000-00016": {
-   "ew": 1008.53,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +3.9%",
+   "ew": 1011.68,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +4.3%",
    "tpm": 1.5,
    "lpo": 980.0,
    "lpod": "2026-11-03",
@@ -11633,9 +11633,9 @@
    ]
   },
   "FST-999-00043": {
-   "ew": 2.99,
-   "ewb": "age-weighted avg of 23 PO(s), half-life 90d, 1 outlier(s) dropped",
-   "tpm": -0.4,
+   "ew": 3.0,
+   "ewb": "age-weighted avg of 21 PO(s), half-life 90d",
+   "tpm": -0.6,
    "lpo": 2.96,
    "lpod": "2026-11-01",
    "avg180": 2.96,
@@ -11660,8 +11660,8 @@
    ]
   },
   "FST-999-00134": {
-   "ew": 0.69,
-   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.7%",
+   "ew": 0.7,
+   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.0%",
    "tpm": 1.2,
    "lpo": 0.6,
    "lpod": "2026-11-17",
@@ -11726,8 +11726,8 @@
    ]
   },
   "FST-999-00188": {
-   "ew": 0.87,
-   "ewb": "age-weighted avg of 20 PO(s), half-life 90d, trend -1.5%/mo \u2192 projected -3.1%",
+   "ew": 0.86,
+   "ewb": "age-weighted avg of 20 PO(s), half-life 90d, trend -1.5%/mo \u2192 projected -3.5%",
    "tpm": -1.5,
    "lpo": 0.8,
    "lpod": "2026-11-17",
@@ -11881,7 +11881,7 @@
   },
   "FST-999-00099": {
    "ew": 0.17,
-   "ewb": "age-weighted avg of 22 PO(s), half-life 90d, trend -1.9%/mo \u2192 projected -5.9%",
+   "ewb": "age-weighted avg of 22 PO(s), half-life 90d, trend -1.9%/mo \u2192 projected -6.4%",
    "tpm": -1.8,
    "lpo": 0.15,
    "lpod": "2026-10-08",
@@ -11969,18 +11969,18 @@
   },
   "FST-999-00199": {
    "ew": 0.18,
-   "ewb": "age-weighted avg of 30 PO(s), half-life 90d, trend -2.3%/mo \u2192 projected -7.4%",
-   "tpm": -2.1,
-   "lpo": 0.26,
-   "lpod": "2026-10-14",
+   "ewb": "age-weighted avg of 31 PO(s), half-life 90d, trend -1.8%/mo \u2192 projected -5.8%",
+   "tpm": -1.8,
+   "lpo": 0.24,
+   "lpod": "2026-11-26",
    "avg180": 0.2,
    "avg12": 0.2,
-   "npo": 56,
+   "npo": 57,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
-     "p": 0.26,
-     "d": "2026-10-14"
+     "p": 0.24,
+     "d": "2026-11-26"
     },
     {
      "n": "MVD FASTENERS PRIVATE LIMITED",
@@ -12008,18 +12008,18 @@
   },
   "FST-999-00371": {
    "ew": 0.45,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d",
-   "tpm": -0.0,
+   "ewb": "age-weighted avg of 16 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 0.45,
-   "lpod": "2026-10-07",
+   "lpod": "2026-11-27",
    "avg180": 0.45,
    "avg12": 0.45,
-   "npo": 34,
+   "npo": 35,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
      "p": 0.45,
-     "d": "2026-10-07"
+     "d": "2026-11-27"
     },
     {
      "n": "MVD FASTENERS PRIVATE LIMITED",
@@ -12047,7 +12047,7 @@
   },
   "FST-999-00250": {
    "ew": 0.16,
-   "ewb": "age-weighted avg of 23 PO(s), half-life 90d, trend -2.2%/mo \u2192 projected -6.8%",
+   "ewb": "age-weighted avg of 23 PO(s), half-life 90d, trend -2.2%/mo \u2192 projected -7.3%",
    "tpm": -2.0,
    "lpo": 0.12,
    "lpod": "2026-10-08",
@@ -12120,12 +12120,12 @@
   },
   "FST-999-00025": {
    "ew": 3.53,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 3.53,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 3.53,
+   "avg12": null,
    "npo": 3,
    "vend": [
     {
@@ -12287,8 +12287,8 @@
    ]
   },
   "FST-999-00488": {
-   "ew": 12.59,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +4.1%",
+   "ew": 12.64,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +4.6%",
    "tpm": 2.0,
    "lpo": 15.0,
    "lpod": "2026-11-06",
@@ -12667,13 +12667,13 @@
    ]
   },
   "AL-111-00004": {
-   "ew": 450.53,
-   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +6.7%",
-   "tpm": 2.1,
+   "ew": 447.77,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +5.3%",
+   "tpm": 1.7,
    "lpo": 399.82,
    "lpod": "2026-11-01",
-   "avg180": 435.81,
-   "avg12": 402.74,
+   "avg180": 434.7,
+   "avg12": 433.55,
    "npo": 23,
    "vend": [
     {
@@ -12694,13 +12694,13 @@
    ]
   },
   "AL-111-00015": {
-   "ew": 448.42,
-   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +6.5%",
-   "tpm": 2.0,
+   "ew": 444.49,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +4.8%",
+   "tpm": 1.5,
    "lpo": 399.82,
    "lpod": "2026-11-01",
-   "avg180": 435.81,
-   "avg12": 400.84,
+   "avg180": 434.7,
+   "avg12": 427.55,
    "npo": 21,
    "vend": [
     {
@@ -12794,13 +12794,13 @@
    ]
   },
   "INS-666-00004": {
-   "ew": 21.76,
-   "ewb": "age-weighted avg of 16 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +7.0%",
-   "tpm": 3.3,
+   "ew": 21.56,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +4.6%",
+   "tpm": 2.1,
    "lpo": 18.5,
    "lpod": "2026-11-01",
    "avg180": 18.5,
-   "avg12": 15.2,
+   "avg12": 18.5,
    "npo": 27,
    "vend": [
     {
@@ -12821,24 +12821,24 @@
    ]
   },
   "INS-666-00172": {
-   "ew": 11.99,
-   "ewb": "age-weighted avg of 20 PO(s), half-life 90d, trend +5.3%/mo \u2192 projected +10.0%",
-   "tpm": 6.2,
-   "lpo": 9.3,
-   "lpod": "2026-11-20",
+   "ew": 12.42,
+   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, trend +5.5%/mo \u2192 projected +10.0%",
+   "tpm": 6.1,
+   "lpo": 13.9,
+   "lpod": "2026-11-26",
    "avg180": 13.9,
-   "avg12": 8.85,
-   "npo": 32,
+   "avg12": 9.07,
+   "npo": 33,
    "vend": [
+    {
+     "n": "Vijay Trading Corporation",
+     "p": 13.9,
+     "d": "2026-11-26"
+    },
     {
      "n": "NAVKAR INC",
      "p": 9.3,
      "d": "2026-11-20"
-    },
-    {
-     "n": "Vijay Trading Corporation",
-     "p": 13.9,
-     "d": "2026-10-16"
     },
     {
      "n": "ENERGY MATTERS",
@@ -12849,12 +12849,12 @@
   },
   "FST-999-00234": {
    "ew": 0.73,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +4.0%",
-   "tpm": 1.6,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +4.0%",
+   "tpm": 1.5,
    "lpo": 0.75,
    "lpod": "2026-11-06",
    "avg180": 0.75,
-   "avg12": 0.6,
+   "avg12": 0.68,
    "npo": 16,
    "vend": [
     {
@@ -12865,13 +12865,13 @@
    ]
   },
   "PKG-000-00002": {
-   "ew": 185.72,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +10.0%",
-   "tpm": 3.1,
+   "ew": 187.16,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +3.0%/mo \u2192 projected +10.0%",
+   "tpm": 3.3,
    "lpo": 178.0,
    "lpod": "2026-11-19",
    "avg180": 178.0,
-   "avg12": 137.5,
+   "avg12": 135.0,
    "npo": 21,
    "vend": [
     {
@@ -12882,9 +12882,9 @@
    ]
   },
   "CMP-444-00499": {
-   "ew": 167.75,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": 0.7,
+   "ew": 168.11,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 168.0,
    "lpod": "2026-11-06",
    "avg180": 168.0,
@@ -13985,12 +13985,12 @@
   },
   "CMP-444-00602": {
    "ew": 520.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
-   "tpm": null,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 520.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 520.0,
+   "avg12": null,
    "npo": 4,
    "vend": [
     {
@@ -14789,126 +14789,126 @@
    ]
   },
   "CMP-444-00076": {
-   "ew": 15.09,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +3.5%",
-   "tpm": 1.1,
+   "ew": 15.08,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +2.4%",
+   "tpm": 1.0,
    "lpo": 15.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 15.0,
-   "avg12": 13.7,
-   "npo": 16,
+   "avg12": 14.35,
+   "npo": 18,
    "vend": [
     {
      "n": "Benaka Electronics",
      "p": 15.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CF-555-00131": {
-   "ew": 10.74,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +3.6%/mo \u2192 projected +10.0%",
-   "tpm": 3.8,
+   "ew": 10.53,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +3.0%/mo \u2192 projected +7.0%",
+   "tpm": 3.2,
    "lpo": 10.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 10.0,
    "avg12": 10.0,
-   "npo": 16,
+   "npo": 18,
    "vend": [
     {
      "n": "MK INDUSTRIES",
      "p": 10.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CF-555-00132": {
-   "ew": 9.62,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +8.9%",
-   "tpm": 2.8,
+   "ew": 9.36,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +5.1%",
+   "tpm": 2.3,
    "lpo": 9.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 9.0,
    "avg12": 9.0,
-   "npo": 16,
+   "npo": 18,
    "vend": [
     {
      "n": "MK INDUSTRIES",
      "p": 9.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "EL-777-00093": {
-   "ew": 9.14,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +6.1%",
-   "tpm": 2.0,
+   "ew": 9.26,
+   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.6%",
+   "tpm": 2.1,
    "lpo": 9.48,
-   "lpod": "2026-10-09",
+   "lpod": "2026-11-27",
    "avg180": 8.2,
-   "avg12": 7.75,
-   "npo": 19,
+   "avg12": 7.97,
+   "npo": 20,
    "vend": [
+    {
+     "n": "Industrial Electro Controls",
+     "p": 9.48,
+     "d": "2026-11-27"
+    },
     {
      "n": "RAYCO ELECTRO ENTERPRISE",
      "p": 9.48,
      "d": "2026-10-09"
-    },
-    {
-     "n": "Industrial Electro Controls",
-     "p": 8.2,
-     "d": "2026-10-05"
     }
    ]
   },
   "EL-777-00094": {
    "ew": 4.51,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": 0.5,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.4,
    "lpo": 4.5,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 4.5,
    "avg12": 4.5,
-   "npo": 17,
+   "npo": 18,
    "vend": [
     {
      "n": "Industrial Electro Controls",
      "p": 4.5,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CC-555-00123": {
-   "ew": 100.63,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": 0.5,
+   "ew": 100.76,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.4,
    "lpo": 101.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 101.0,
    "avg12": 101.0,
-   "npo": 16,
+   "npo": 18,
    "vend": [
     {
      "n": "Dev Component Pvt. Ltd.",
      "p": 101.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CMP-444-00319": {
    "ew": 12.0,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 12.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 12.0,
    "avg12": 12.0,
-   "npo": 15,
+   "npo": 17,
    "vend": [
     {
      "n": "Bhagavathi Industries",
      "p": 12.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -14930,87 +14930,87 @@
    ]
   },
   "CF-555-00149": {
-   "ew": 31.24,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +5.2%",
-   "tpm": 1.9,
+   "ew": 30.86,
+   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.6%",
+   "tpm": 1.7,
    "lpo": 30.0,
-   "lpod": "2026-11-03",
+   "lpod": "2026-11-27",
    "avg180": 30.0,
    "avg12": 30.0,
-   "npo": 17,
+   "npo": 19,
    "vend": [
     {
      "n": "MK INDUSTRIES",
      "p": 30.0,
-     "d": "2026-11-03"
+     "d": "2026-11-27"
     }
    ]
   },
   "CF-555-00150": {
-   "ew": 27.25,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +6.1%",
-   "tpm": 1.9,
+   "ew": 26.72,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +3.6%",
+   "tpm": 1.6,
    "lpo": 26.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 26.0,
    "avg12": 26.0,
-   "npo": 16,
+   "npo": 18,
    "vend": [
     {
      "n": "MK INDUSTRIES",
      "p": 26.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CF-555-00207": {
-   "ew": 27.25,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +6.1%",
-   "tpm": 1.9,
+   "ew": 26.72,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +3.6%",
+   "tpm": 1.6,
    "lpo": 26.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 26.0,
    "avg12": 26.0,
-   "npo": 16,
+   "npo": 18,
    "vend": [
     {
      "n": "MK INDUSTRIES",
      "p": 26.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CC-555-00134": {
-   "ew": 146.1,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": 0.8,
+   "ew": 146.42,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.7,
    "lpo": 147.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 147.0,
    "avg12": 147.0,
-   "npo": 17,
+   "npo": 19,
    "vend": [
     {
      "n": "Dev Component Pvt. Ltd.",
      "p": 147.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
   "CC-555-00135": {
-   "ew": 146.1,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
-   "tpm": 0.8,
+   "ew": 146.42,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.7,
    "lpo": 147.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-27",
    "avg180": 147.0,
    "avg12": 147.0,
-   "npo": 17,
+   "npo": 19,
    "vend": [
     {
      "n": "Dev Component Pvt. Ltd.",
      "p": 147.0,
-     "d": "2026-10-05"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -15049,8 +15049,8 @@
    ]
   },
   "TMP-000-00266": {
-   "ew": 9.21,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.0%/mo \u2192 projected -8.7%",
+   "ew": 9.19,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.0%/mo \u2192 projected -8.9%",
    "tpm": -1.0,
    "lpo": 10.0,
    "lpod": "2026-05-19",
@@ -15285,13 +15285,13 @@
    ]
   },
   "TMP-000-00480": {
-   "ew": 47.44,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 50.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 50.0,
    "lpod": "2026-09-05",
    "avg180": 50.0,
-   "avg12": 37.5,
+   "avg12": 50.0,
    "npo": 4,
    "vend": [
     {
@@ -15463,8 +15463,8 @@
    ]
   },
   "FST-999-00169": {
-   "ew": 3.84,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +5.4%",
+   "ew": 3.86,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +5.9%",
    "tpm": 2.0,
    "lpo": 4.0,
    "lpod": "2026-09-16",
@@ -15828,7 +15828,7 @@
    "tpm": null,
    "lpo": 165742.0,
    "lpod": "2026-11-12",
-   "avg180": 24300.0,
+   "avg180": 91200.0,
    "avg12": 24300.0,
    "npo": 15,
    "vend": [
@@ -15867,8 +15867,8 @@
    ]
   },
   "EL-777-00638": {
-   "ew": 39796.27,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -1.6%/mo \u2192 projected -2.3%",
+   "ew": 39650.01,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -1.6%/mo \u2192 projected -2.7%",
    "tpm": -1.5,
    "lpo": 38710.0,
    "lpod": "2026-11-05",
@@ -15889,8 +15889,8 @@
    ]
   },
   "EL-777-00639": {
-   "ew": 39844.51,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -1.8%/mo \u2192 projected -5.3%",
+   "ew": 39670.04,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -1.8%/mo \u2192 projected -5.7%",
    "tpm": -1.6,
    "lpo": 40000.0,
    "lpod": "2026-11-05",
@@ -15972,8 +15972,8 @@
    ]
   },
   "CU-222-00032": {
-   "ew": 1086.61,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +3.5%",
+   "ew": 1089.68,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +3.8%",
    "tpm": 1.3,
    "lpo": 1069.0,
    "lpod": "2026-11-05",
@@ -15989,8 +15989,8 @@
    ]
   },
   "CU-222-00033": {
-   "ew": 1208.71,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +3.7%",
+   "ew": 1212.24,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +4.0%",
    "tpm": 1.4,
    "lpo": 1189.0,
    "lpod": "2026-11-05",
@@ -16041,52 +16041,52 @@
   },
   "CMP-444-00084": {
    "ew": 49.0,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 49.0,
-   "lpod": "2026-11-03",
+   "lpod": "2026-11-26",
    "avg180": 49.0,
    "avg12": 49.0,
-   "npo": 11,
+   "npo": 12,
    "vend": [
     {
      "n": "Bhagavathi Industries",
      "p": 49.0,
-     "d": "2026-11-03"
+     "d": "2026-11-26"
     }
    ]
   },
   "AL-222-00046": {
-   "ew": 500.88,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ew": 504.92,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.8,
    "lpo": 510.0,
-   "lpod": "2026-11-23",
+   "lpod": "2026-11-27",
    "avg180": 510.0,
    "avg12": 470.0,
-   "npo": 8,
+   "npo": 9,
    "vend": [
     {
      "n": "AAR AAR Mittal & Sons",
      "p": 510.0,
-     "d": "2026-11-23"
+     "d": "2026-11-27"
     }
    ]
   },
   "AL-222-00041": {
-   "ew": 498.81,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +5.0%",
-   "tpm": 1.3,
-   "lpo": 490.0,
-   "lpod": "2026-10-05",
-   "avg180": 490.0,
-   "avg12": 440.0,
-   "npo": 12,
+   "ew": 471.59,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.8,
+   "lpo": 470.0,
+   "lpod": "2026-11-27",
+   "avg180": 470.0,
+   "avg12": 455.0,
+   "npo": 14,
    "vend": [
     {
      "n": "AAR AAR Mittal & Sons",
-     "p": 490.0,
-     "d": "2026-10-05"
+     "p": 470.0,
+     "d": "2026-11-27"
     },
     {
      "n": "Solar Electro Controls",
@@ -16096,19 +16096,19 @@
    ]
   },
   "AL-222-00051": {
-   "ew": 487.88,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
-   "lpo": 490.0,
-   "lpod": "2026-11-17",
+   "ew": 484.94,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.8,
+   "lpo": 480.0,
+   "lpod": "2026-11-27",
    "avg180": 490.0,
-   "avg12": 490.0,
-   "npo": 6,
+   "avg12": 485.0,
+   "npo": 7,
    "vend": [
     {
      "n": "AAR AAR Mittal & Sons",
-     "p": 490.0,
-     "d": "2026-11-17"
+     "p": 480.0,
+     "d": "2026-11-27"
     },
     {
      "n": "Solar Electro Controls",
@@ -16119,23 +16119,23 @@
   },
   "FST-999-00370": {
    "ew": 0.95,
-   "ewb": "age-weighted avg of 21 PO(s), half-life 90d, 1 outlier(s) dropped",
+   "ewb": "age-weighted avg of 22 PO(s), half-life 90d, 1 outlier(s) dropped",
    "tpm": 0.0,
    "lpo": 0.95,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-26",
    "avg180": 0.95,
    "avg12": 0.95,
-   "npo": 32,
+   "npo": 33,
    "vend": [
+    {
+     "n": "Shree Kuladevata Enterprises",
+     "p": 0.95,
+     "d": "2026-11-26"
+    },
     {
      "n": "ENERGY MATTERS",
      "p": 0.95,
      "d": "2026-10-14"
-    },
-    {
-     "n": "Shree Kuladevata Enterprises",
-     "p": 0.95,
-     "d": "2026-10-08"
     },
     {
      "n": "Kamlesh Industries",
@@ -16270,8 +16270,8 @@
    ]
   },
   "INS-666-00021": {
-   "ew": 13.24,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, 1 outlier(s) dropped, trend +3.0%/mo \u2192 projected +8.6%",
+   "ew": 13.33,
+   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, 1 outlier(s) dropped, trend +3.0%/mo \u2192 projected +9.3%",
    "tpm": 3.3,
    "lpo": 13.2,
    "lpod": "2026-11-03",
@@ -16314,8 +16314,8 @@
    ]
   },
   "INS-666-00133": {
-   "ew": 27.76,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.7%",
+   "ew": 27.88,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +6.1%",
    "tpm": 2.2,
    "lpo": 29.04,
    "lpod": "2026-11-03",
@@ -16342,18 +16342,18 @@
   },
   "FST-999-00326": {
    "ew": 1.85,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 1.85,
-   "lpod": "2026-10-16",
+   "lpod": "2026-11-26",
    "avg180": 1.85,
    "avg12": 1.85,
-   "npo": 9,
+   "npo": 10,
    "vend": [
     {
      "n": "ENERGY MATTERS",
      "p": 1.85,
-     "d": "2026-10-16"
+     "d": "2026-11-26"
     }
    ]
   },
@@ -16544,7 +16544,7 @@
   },
   "FST-999-00372": {
    "ew": 0.43,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.6%/mo \u2192 projected -8.4%",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.6%/mo \u2192 projected -8.8%",
    "tpm": -1.5,
    "lpo": 0.45,
    "lpod": "2026-09-10",
@@ -16583,7 +16583,7 @@
   },
   "FST-999-00334": {
    "ew": 0.88,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +5.1%",
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +5.4%",
    "tpm": 1.5,
    "lpo": 0.85,
    "lpod": "2026-10-05",
@@ -16604,36 +16604,36 @@
    ]
   },
   "FST-999-00345": {
-   "ew": 11.48,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +6.2%",
-   "tpm": 1.7,
-   "lpo": 11.0,
-   "lpod": "2026-10-05",
+   "ew": 10.22,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.7,
+   "lpo": 9.0,
+   "lpod": "2026-11-26",
    "avg180": 11.0,
-   "avg12": 11.0,
-   "npo": 10,
+   "avg12": 10.25,
+   "npo": 11,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
-     "p": 11.0,
-     "d": "2026-10-05"
+     "p": 9.0,
+     "d": "2026-11-26"
     }
    ]
   },
   "FST-999-00373": {
    "ew": 7.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 7.0,
-   "lpod": "2026-10-07",
+   "lpod": "2026-11-27",
    "avg180": 7.0,
    "avg12": 7.0,
-   "npo": 8,
+   "npo": 9,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
      "p": 7.0,
-     "d": "2026-10-07"
+     "d": "2026-11-27"
     },
     {
      "n": "MVD FASTENERS PRIVATE LIMITED",
@@ -16694,8 +16694,8 @@
    ]
   },
   "INS-666-00012": {
-   "ew": 9.9,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.0%/mo \u2192 projected -6.1%",
+   "ew": 9.87,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -1.0%/mo \u2192 projected -6.4%",
    "tpm": -1.0,
    "lpo": 10.25,
    "lpod": "2026-09-10",
@@ -16821,8 +16821,8 @@
    ]
   },
   "CMP-444-00231": {
-   "ew": 541.16,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.4%/mo \u2192 projected -9.7%",
+   "ew": 539.46,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.4%/mo \u2192 projected -10.0%",
    "tpm": -1.3,
    "lpo": 590.0,
    "lpod": "2026-06-15",
@@ -17258,7 +17258,7 @@
   },
   "FST-999-00162": {
    "ew": 0.19,
-   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -7.1%",
+   "ewb": "age-weighted avg of 18 PO(s), half-life 90d, trend -2.7%/mo \u2192 projected -7.7%",
    "tpm": -2.5,
    "lpo": 0.2,
    "lpod": "2026-11-17",
@@ -17498,9 +17498,9 @@
    ]
   },
   "FST-999-00092": {
-   "ew": 3.41,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +2.5%/mo \u2192 projected +6.0%",
-   "tpm": 2.8,
+   "ew": 3.43,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +2.5%/mo \u2192 projected +6.2%",
+   "tpm": 2.7,
    "lpo": 2.5,
    "lpod": "2026-11-06",
    "avg180": 2.85,
@@ -17515,8 +17515,8 @@
    ]
   },
   "FST-999-00140": {
-   "ew": 62.03,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +2.3%",
+   "ew": 62.3,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +2.7%",
    "tpm": 2.0,
    "lpo": 62.0,
    "lpod": "2026-11-06",
@@ -17685,19 +17685,19 @@
    ]
   },
   "CF-555-00028": {
-   "ew": 35.61,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 35.82,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 36.0,
-   "lpod": "2026-10-24",
+   "lpod": "2026-11-27",
    "avg180": 36.0,
-   "avg12": 34.3,
-   "npo": 6,
+   "avg12": 36.0,
+   "npo": 7,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
      "p": 36.0,
-     "d": "2026-10-24"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -17720,12 +17720,12 @@
   },
   "INS-666-00151": {
    "ew": 1875.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1875.0,
    "lpod": "2025-11-26",
    "avg180": null,
-   "avg12": 1875.0,
+   "avg12": null,
    "npo": 2,
    "vend": [
     {
@@ -17907,7 +17907,7 @@
    "tpm": -2.9,
    "lpo": 504.0,
    "lpod": "2026-10-31",
-   "avg180": 720.0,
+   "avg180": 736.0,
    "avg12": 728.5,
    "npo": 11,
    "vend": [
@@ -17953,9 +17953,9 @@
    ]
   },
   "TMP-000-00485": {
-   "ew": 57.79,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, 3 outlier(s) dropped, trend +2.1%/mo \u2192 projected +7.6%",
-   "tpm": 2.3,
+   "ew": 58.28,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, 3 outlier(s) dropped, trend +2.2%/mo \u2192 projected +8.1%",
+   "tpm": 2.4,
    "lpo": 55.06,
    "lpod": "2026-11-05",
    "avg180": 55.06,
@@ -18346,13 +18346,13 @@
    ]
   },
   "INS-666-00338": {
-   "ew": 1721.16,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 1600.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1600.0,
    "lpod": "2025-12-27",
    "avg180": null,
-   "avg12": 1737.5,
+   "avg12": 1600.0,
    "npo": 3,
    "vend": [
     {
@@ -18594,8 +18594,8 @@
    ]
   },
   "EL-777-00667": {
-   "ew": 10.79,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.1%/mo \u2192 projected +5.8%",
+   "ew": 10.84,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.1%/mo \u2192 projected +6.3%",
    "tpm": 2.3,
    "lpo": 10.67,
    "lpod": "2026-10-24",
@@ -18621,8 +18621,8 @@
    ]
   },
   "EL-777-00670": {
-   "ew": 37.89,
-   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +3.3%/mo \u2192 projected +6.4%",
+   "ew": 38.16,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +3.3%/mo \u2192 projected +7.2%",
    "tpm": 3.7,
    "lpo": 40.0,
    "lpod": "2026-11-20",
@@ -18648,8 +18648,8 @@
    ]
   },
   "EL-777-00671": {
-   "ew": 63.29,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +7.7%",
+   "ew": 63.72,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +8.5%",
    "tpm": 3.7,
    "lpo": 68.0,
    "lpod": "2026-11-20",
@@ -18748,8 +18748,8 @@
    ]
   },
   "CU-111-00001": {
-   "ew": 1711.4,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +7.3%",
+   "ew": 1719.73,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +7.8%",
    "tpm": 2.5,
    "lpo": 1685.0,
    "lpod": "2026-11-05",
@@ -18765,8 +18765,8 @@
    ]
   },
   "CU-222-00153": {
-   "ew": 41.53,
-   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.1%",
+   "ew": 41.71,
+   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.5%",
    "tpm": 2.1,
    "lpo": 38.71,
    "lpod": "2026-11-20",
@@ -18792,8 +18792,8 @@
    ]
   },
   "CMP-444-00019": {
-   "ew": 331.34,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +6.5%",
+   "ew": 333.33,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +2.8%/mo \u2192 projected +7.2%",
    "tpm": 3.1,
    "lpo": 310.0,
    "lpod": "2026-11-06",
@@ -19196,7 +19196,7 @@
    "lpod": "2026-09-25",
    "avg180": 15.0,
    "avg12": 15.0,
-   "npo": 9,
+   "npo": 10,
    "vend": [
     {
      "n": "Bhagavathi Industries",
@@ -19213,7 +19213,7 @@
    "lpod": "2026-09-25",
    "avg180": 35.5,
    "avg12": 35.5,
-   "npo": 9,
+   "npo": 10,
    "vend": [
     {
      "n": "Bhagavathi Industries",
@@ -19223,8 +19223,8 @@
    ]
   },
   "CU-222-00121": {
-   "ew": 1619.82,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +7.7%",
+   "ew": 1626.32,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +8.1%",
    "tpm": 2.0,
    "lpo": 1580.0,
    "lpod": "2026-09-25",
@@ -19250,8 +19250,8 @@
    ]
   },
   "CU-222-00122": {
-   "ew": 1619.82,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +7.7%",
+   "ew": 1626.32,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +8.1%",
    "tpm": 2.0,
    "lpo": 1580.0,
    "lpod": "2026-09-25",
@@ -19322,8 +19322,8 @@
   },
   "TMP-000-00136": {
    "ew": 2.08,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 2.08,
    "lpod": "2026-02-03",
    "avg180": null,
@@ -19338,19 +19338,19 @@
    ]
   },
   "FST-999-00431": {
-   "ew": 8.62,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
-   "lpo": 9.0,
-   "lpod": "2026-09-25",
-   "avg180": 9.0,
-   "avg12": 7.0,
-   "npo": 5,
+   "ew": 9.85,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.7%/mo \u2192 projected +4.7%",
+   "tpm": 3.0,
+   "lpo": 10.0,
+   "lpod": "2026-11-27",
+   "avg180": 9.5,
+   "avg12": 8.0,
+   "npo": 6,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
-     "p": 9.0,
-     "d": "2026-09-25"
+     "p": 10.0,
+     "d": "2026-11-27"
     }
    ]
   },
@@ -19775,18 +19775,18 @@
   },
   "PRD-SPL-00003": {
    "ew": 30.0,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 30.0,
-   "lpod": "2026-11-11",
+   "lpod": "2026-11-30",
    "avg180": 30.0,
    "avg12": 30.0,
-   "npo": 15,
+   "npo": 16,
    "vend": [
     {
      "n": "Peenya Industrial Gases Pvt Ltd",
      "p": 30.0,
-     "d": "2026-11-11"
+     "d": "2026-11-30"
     }
    ]
   },
@@ -19937,19 +19937,19 @@
    ]
   },
   "FST-999-01000": {
-   "ew": 9.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 9.5,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 9.0,
-   "lpod": "2025-10-08",
-   "avg180": null,
-   "avg12": null,
-   "npo": 2,
+   "lpo": 9.5,
+   "lpod": "2026-11-27",
+   "avg180": 9.5,
+   "avg12": 9.5,
+   "npo": 3,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
-     "p": 9.0,
-     "d": "2025-10-08"
+     "p": 9.5,
+     "d": "2026-11-27"
     }
    ]
   },
@@ -20375,8 +20375,8 @@
    ]
   },
   "EL-777-00568": {
-   "ew": 216.13,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.5%",
+   "ew": 217.07,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.0%/mo \u2192 projected +5.9%",
    "tpm": 2.1,
    "lpo": 207.36,
    "lpod": "2026-10-06",
@@ -20392,8 +20392,8 @@
    ]
   },
   "EL-777-00569": {
-   "ew": 217.51,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +5.0%",
+   "ew": 218.36,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.8%/mo \u2192 projected +5.4%",
    "tpm": 1.8,
    "lpo": 207.36,
    "lpod": "2026-10-06",
@@ -20824,7 +20824,7 @@
   },
   "FST-999-00764": {
    "ew": 1.35,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, 6 outlier(s) dropped",
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, 5 outlier(s) dropped",
    "tpm": null,
    "lpo": 1.35,
    "lpod": "2026-10-08",
@@ -20845,9 +20845,9 @@
    ]
   },
   "FST-999-00765": {
-   "ew": 0.8,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend -14.1%/mo \u2192 projected -10.0%",
-   "tpm": -12.6,
+   "ew": 0.96,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +7.0%/mo \u2192 projected +10.0%",
+   "tpm": 7.1,
    "lpo": 0.9,
    "lpod": "2026-10-08",
    "avg180": 0.9,
@@ -21295,9 +21295,9 @@
    ]
   },
   "CH-303-00002": {
-   "ew": 1142.14,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, trend +4.5%/mo \u2192 projected +10.0%",
-   "tpm": 4.7,
+   "ew": 1146.59,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +5.2%/mo \u2192 projected +10.0%",
+   "tpm": 5.4,
    "lpo": 1189.5,
    "lpod": "2026-07-08",
    "avg180": 1189.5,
@@ -21317,13 +21317,13 @@
    ]
   },
   "CH-303-00023": {
-   "ew": 597.91,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +10.0%",
-   "tpm": 2.3,
+   "ew": 602.52,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +10.0%",
+   "tpm": 2.4,
    "lpo": 553.8,
    "lpod": "2026-07-08",
    "avg180": 553.8,
-   "avg12": 553.0,
+   "avg12": 553.4,
    "npo": 10,
    "vend": [
     {
@@ -21357,12 +21357,12 @@
   },
   "SER-ADM-00005": {
    "ew": 14500.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d, 2 outlier(s) dropped",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d, 1 outlier(s) dropped",
    "tpm": null,
    "lpo": 14500.0,
    "lpod": "2026-07-02",
    "avg180": 14500.0,
-   "avg12": 8500.0,
+   "avg12": 14500.0,
    "npo": 6,
    "vend": [
     {
@@ -22049,8 +22049,8 @@
    ]
   },
   "PKG-000-00003": {
-   "ew": 190.1,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +8.9%",
+   "ew": 191.12,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +9.5%",
    "tpm": 2.8,
    "lpo": 178.0,
    "lpod": "2026-10-06",
@@ -22838,8 +22838,8 @@
    ]
   },
   "FST-999-00849": {
-   "ew": 1.42,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -2.9%/mo \u2192 projected -7.7%",
+   "ew": 1.41,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -2.9%/mo \u2192 projected -8.3%",
    "tpm": -2.6,
    "lpo": 1.5,
    "lpod": "2026-11-05",
@@ -23116,8 +23116,8 @@
    ]
   },
   "FST-999-00874": {
-   "ew": 2.56,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.1%/mo \u2192 projected +3.8%",
+   "ew": 2.57,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +2.1%/mo \u2192 projected +4.3%",
    "tpm": 2.2,
    "lpo": 2.5,
    "lpod": "2026-11-06",
@@ -23194,8 +23194,8 @@
    ]
   },
   "CU-222-00201": {
-   "ew": 16.09,
-   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, 1 outlier(s) dropped, trend +1.1%/mo \u2192 projected +2.3%",
+   "ew": 16.13,
+   "ewb": "age-weighted avg of 13 PO(s), half-life 90d, 1 outlier(s) dropped, trend +1.1%/mo \u2192 projected +2.5%",
    "tpm": 1.1,
    "lpo": 16.45,
    "lpod": "2026-11-20",
@@ -23356,8 +23356,8 @@
    ]
   },
   "CU-222-00344": {
-   "ew": 9.91,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.7%",
+   "ew": 9.94,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.0%",
    "tpm": 1.3,
    "lpo": 9.66,
    "lpod": "2026-11-20",
@@ -23383,8 +23383,8 @@
    ]
   },
   "CU-222-00345": {
-   "ew": 9.91,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.7%",
+   "ew": 9.94,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.0%",
    "tpm": 1.3,
    "lpo": 9.66,
    "lpod": "2026-11-20",
@@ -23410,8 +23410,8 @@
    ]
   },
   "CU-222-00346": {
-   "ew": 9.91,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +2.7%",
+   "ew": 9.94,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +1.2%/mo \u2192 projected +3.0%",
    "tpm": 1.3,
    "lpo": 9.66,
    "lpod": "2026-11-20",
@@ -24040,7 +24040,7 @@
    "tpm": null,
    "lpo": 60.0,
    "lpod": "2026-06-02",
-   "avg180": 60.0,
+   "avg180": null,
    "avg12": 60.0,
    "npo": 4,
    "vend": [
@@ -24052,19 +24052,19 @@
    ]
   },
   "INS-666-00080": {
-   "ew": 243.53,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +2.5%",
-   "tpm": 3.5,
+   "ew": 244.04,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +3.2%/mo \u2192 projected +2.5%",
+   "tpm": 3.4,
    "lpo": 240.0,
-   "lpod": "2026-11-19",
+   "lpod": "2026-11-27",
    "avg180": 240.0,
    "avg12": 240.0,
-   "npo": 6,
+   "npo": 7,
    "vend": [
     {
      "n": "Ganapathy Industries",
      "p": 240.0,
-     "d": "2026-11-19"
+     "d": "2026-11-27"
     },
     {
      "n": "HARNAWA INSULATIONS PRIVATE LIMITED",
@@ -24091,19 +24091,19 @@
    ]
   },
   "INS-666-00081": {
-   "ew": 225.64,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +3.0%/mo \u2192 projected +4.1%",
-   "tpm": 3.2,
+   "ew": 230.42,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +3.1%/mo \u2192 projected +4.1%",
+   "tpm": 3.3,
    "lpo": 240.0,
-   "lpod": "2026-11-19",
+   "lpod": "2026-11-26",
    "avg180": 240.0,
-   "avg12": 175.0,
-   "npo": 9,
+   "avg12": 207.5,
+   "npo": 10,
    "vend": [
     {
      "n": "Ganapathy Industries",
      "p": 240.0,
-     "d": "2026-11-19"
+     "d": "2026-11-26"
     },
     {
      "n": "HARNAWA INSULATIONS PRIVATE LIMITED",
@@ -24218,13 +24218,13 @@
    ]
   },
   "INS-666-00224": {
-   "ew": 307.35,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
-   "tpm": 0.7,
+   "ew": 307.69,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.8,
    "lpo": 310.0,
    "lpod": "2026-11-01",
    "avg180": 310.0,
-   "avg12": 295.0,
+   "avg12": 300.0,
    "npo": 9,
    "vend": [
     {
@@ -24240,19 +24240,19 @@
    ]
   },
   "AL-222-00029": {
-   "ew": 485.82,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d",
-   "tpm": 0.9,
-   "lpo": 490.0,
-   "lpod": "2026-11-17",
+   "ew": 484.17,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": 0.7,
+   "lpo": 480.0,
+   "lpod": "2026-11-26",
    "avg180": 490.0,
-   "avg12": 490.0,
-   "npo": 10,
+   "avg12": 485.0,
+   "npo": 11,
    "vend": [
     {
      "n": "AAR AAR Mittal & Sons",
-     "p": 490.0,
-     "d": "2026-11-17"
+     "p": 480.0,
+     "d": "2026-11-26"
     },
     {
      "n": "Solar Electro Controls",
@@ -24262,19 +24262,19 @@
    ]
   },
   "AL-222-00031": {
-   "ew": 496.07,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +4.1%",
-   "tpm": 1.0,
-   "lpo": 480.0,
-   "lpod": "2026-10-05",
-   "avg180": 481.5,
-   "avg12": 480.0,
-   "npo": 7,
+   "ew": 473.9,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": 0.7,
+   "lpo": 470.0,
+   "lpod": "2026-11-26",
+   "avg180": 480.0,
+   "avg12": 475.0,
+   "npo": 8,
    "vend": [
     {
      "n": "AAR AAR Mittal & Sons",
-     "p": 480.0,
-     "d": "2026-10-05"
+     "p": 470.0,
+     "d": "2026-11-26"
     },
     {
      "n": "Solar Electro Controls",
@@ -24301,19 +24301,19 @@
    ]
   },
   "INS-666-00073": {
-   "ew": 7.43,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
-   "tpm": -0.5,
+   "ew": 7.41,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "tpm": -0.4,
    "lpo": 7.4,
-   "lpod": "2026-10-30",
+   "lpod": "2026-11-27",
    "avg180": 7.4,
-   "avg12": 7.35,
-   "npo": 10,
+   "avg12": 7.4,
+   "npo": 12,
    "vend": [
     {
      "n": "Vijay Trading Corporation",
      "p": 7.4,
-     "d": "2026-10-30"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -24666,8 +24666,8 @@
    ]
   },
   "PVT00000272": {
-   "ew": 521.12,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.0%/mo \u2192 projected -6.5%",
+   "ew": 519.81,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.0%/mo \u2192 projected -6.7%",
    "tpm": -1.0,
    "lpo": 546.0,
    "lpod": "2026-08-01",
@@ -24902,13 +24902,13 @@
    ]
   },
   "FST-999-00574": {
-   "ew": 1.79,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.9%/mo \u2192 projected +8.5%",
-   "tpm": 3.2,
+   "ew": 1.68,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 1.7,
    "lpod": "2026-11-05",
    "avg180": 1.7,
-   "avg12": 1.6,
+   "avg12": 1.7,
    "npo": 6,
    "vend": [
     {
@@ -25468,19 +25468,19 @@
    ]
   },
   "CMP-444-00444": {
-   "ew": 321.99,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +4.1%",
-   "tpm": 2.2,
+   "ew": 313.62,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +2.6%",
+   "tpm": 1.5,
    "lpo": 290.0,
-   "lpod": "2026-11-06",
+   "lpod": "2026-11-28",
    "avg180": 290.0,
    "avg12": 290.0,
-   "npo": 9,
+   "npo": 10,
    "vend": [
     {
      "n": "Vijay Trading Corporation",
      "p": 290.0,
-     "d": "2026-11-06"
+     "d": "2026-11-28"
     },
     {
      "n": "FIBERLINK COMPOSITES PRIVATE LIMITED",
@@ -25637,7 +25637,7 @@
   },
   "PKG-000-00143": {
    "ew": 970.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 970.0,
    "lpod": "2026-07-08",
@@ -25962,9 +25962,9 @@
    ]
   },
   "PNR-202-00075": {
-   "ew": 3.31,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": -0.7,
+   "ew": 3.3,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d",
+   "tpm": -0.8,
    "lpo": 3.3,
    "lpod": "2026-10-16",
    "avg180": 3.3,
@@ -26157,7 +26157,7 @@
    "tpm": null,
    "lpo": 39500.0,
    "lpod": "2026-06-02",
-   "avg180": 39500.0,
+   "avg180": null,
    "avg12": 39500.0,
    "npo": 4,
    "vend": [
@@ -26773,7 +26773,7 @@
    "tpm": null,
    "lpo": 180.0,
    "lpod": "2026-05-28",
-   "avg180": 180.0,
+   "avg180": null,
    "avg12": 180.0,
    "npo": 4,
    "vend": [
@@ -26790,7 +26790,7 @@
    "tpm": null,
    "lpo": 180.0,
    "lpod": "2026-05-28",
-   "avg180": 180.0,
+   "avg180": null,
    "avg12": 180.0,
    "npo": 4,
    "vend": [
@@ -27006,8 +27006,8 @@
    ]
   },
   "EL-777-00677": {
-   "ew": 1900.26,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +8.7%",
+   "ew": 1906.0,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.4%/mo \u2192 projected +9.1%",
    "tpm": 1.5,
    "lpo": 1780.0,
    "lpod": "2026-06-30",
@@ -27050,9 +27050,9 @@
    ]
   },
   "PNR-202-00063": {
-   "ew": 1.37,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
-   "tpm": -0.8,
+   "ew": 1.24,
+   "ewb": "age-weighted avg of 11 PO(s), half-life 90d, trend -11.7%/mo \u2192 projected -10.0%",
+   "tpm": -11.4,
    "lpo": 1.3,
    "lpod": "2026-10-16",
    "avg180": 1.3,
@@ -27214,7 +27214,7 @@
   },
   "FST-999-00202": {
    "ew": 0.38,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, 1 outlier(s) dropped, trend -2.0%/mo \u2192 projected -5.4%",
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, 1 outlier(s) dropped, trend -2.0%/mo \u2192 projected -5.9%",
    "tpm": -2.0,
    "lpo": 0.4,
    "lpod": "2026-10-08",
@@ -27560,8 +27560,8 @@
    ]
   },
   "CU-222-00208": {
-   "ew": 129.14,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +5.2%",
+   "ew": 129.87,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +2.6%/mo \u2192 projected +5.8%",
    "tpm": 2.6,
    "lpo": 124.77,
    "lpod": "2026-11-20",
@@ -27604,13 +27604,13 @@
    ]
   },
   "CMP-444-00399": {
-   "ew": 150.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d, 2 outlier(s) dropped",
+   "ew": 378.49,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 500.0,
    "lpod": "2026-03-04",
    "avg180": null,
-   "avg12": 150.0,
+   "avg12": 325.0,
    "npo": 4,
    "vend": [
     {
@@ -27660,8 +27660,8 @@
    ]
   },
   "FST-999-00342": {
-   "ew": 1.99,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -7.2%",
+   "ew": 1.97,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -7.7%",
    "tpm": -2.3,
    "lpo": 2.6,
    "lpod": "2026-11-05",
@@ -27677,8 +27677,8 @@
    ]
   },
   "FST-999-00876": {
-   "ew": 1.15,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -5.8%/mo \u2192 projected -8.4%",
+   "ew": 1.13,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -5.8%/mo \u2192 projected -9.8%",
    "tpm": -4.7,
    "lpo": 1.2,
    "lpod": "2026-11-06",
@@ -27947,9 +27947,9 @@
    ]
   },
   "FST-999-00875": {
-   "ew": 1.37,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -2.1%/mo \u2192 projected -4.2%",
-   "tpm": -1.9,
+   "ew": 1.33,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -3.5%/mo \u2192 projected -7.2%",
+   "tpm": -3.1,
    "lpo": 1.4,
    "lpod": "2026-11-06",
    "avg180": 1.4,
@@ -28013,8 +28013,8 @@
    ]
   },
   "CH-303-00013": {
-   "ew": 3163.44,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +6.7%",
+   "ew": 3178.82,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.3%/mo \u2192 projected +7.2%",
    "tpm": 2.4,
    "lpo": 3546.0,
    "lpod": "2026-10-08",
@@ -28070,18 +28070,18 @@
   },
   "EL-777-00449": {
    "ew": 2600.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 2600.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-28",
    "avg180": 2600.0,
    "avg12": 2600.0,
-   "npo": 5,
+   "npo": 6,
    "vend": [
     {
      "n": "S V ELECTRONICS",
      "p": 2600.0,
-     "d": "2026-10-14"
+     "d": "2026-11-28"
     },
     {
      "n": "ENERGY MATTERS",
@@ -28505,8 +28505,8 @@
    ]
   },
   "EN-888-00987": {
-   "ew": 1083.04,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +2.2%",
+   "ew": 1086.71,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +2.5%",
    "tpm": 1.5,
    "lpo": 1019.0,
    "lpod": "2026-11-19",
@@ -28771,7 +28771,7 @@
   },
   "PKG-000-00138": {
    "ew": 94.0,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, 1 outlier(s) dropped",
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 94.0,
    "lpod": "2026-09-11",
@@ -28814,7 +28814,7 @@
    "tpm": null,
    "lpo": 77.86,
    "lpod": "2026-05-28",
-   "avg180": 77.86,
+   "avg180": null,
    "avg12": 77.86,
    "npo": 2,
    "vend": [
@@ -28836,7 +28836,7 @@
    "tpm": null,
    "lpo": 10.4,
    "lpod": "2026-05-28",
-   "avg180": 10.4,
+   "avg180": null,
    "avg12": 9.7,
    "npo": 3,
    "vend": [
@@ -28902,7 +28902,7 @@
    "tpm": null,
    "lpo": 50.6,
    "lpod": "2026-05-28",
-   "avg180": 50.6,
+   "avg180": null,
    "avg12": 18.84,
    "npo": 5,
    "vend": [
@@ -28941,9 +28941,9 @@
    ]
   },
   "PRD-SPL-00166": {
-   "ew": 40.98,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -1.1%/mo \u2192 projected -2.7%",
-   "tpm": -1.1,
+   "ew": 41.89,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.6,
    "lpo": 42.0,
    "lpod": "2026-11-02",
    "avg180": 42.0,
@@ -28964,8 +28964,8 @@
   },
   "MFS-111-00081": {
    "ew": 38500.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 38500.0,
    "lpod": "2026-02-25",
    "avg180": null,
@@ -28991,7 +28991,7 @@
    "lpo": 515.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 515.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29008,7 +29008,7 @@
    "lpo": 17.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 17.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29025,7 +29025,7 @@
    "lpo": 275.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 275.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29036,13 +29036,13 @@
    ]
   },
   "CMP-444-00624": {
-   "ew": 263.66,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 261.0,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 280.0,
    "lpod": "2026-10-28",
    "avg180": 260.0,
-   "avg12": 280.0,
+   "avg12": 260.0,
    "npo": 3,
    "vend": [
     {
@@ -29064,7 +29064,7 @@
   },
   "FST-999-00011": {
    "ew": 16.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 16.0,
    "lpod": "2026-11-20",
@@ -29080,8 +29080,8 @@
    ]
   },
   "FST-999-00015": {
-   "ew": 6.56,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 6.6,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 6.6,
    "lpod": "2026-11-20",
@@ -29097,8 +29097,8 @@
    ]
   },
   "FST-999-00019": {
-   "ew": 7.71,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "ew": 7.7,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 7.7,
    "lpod": "2026-11-20",
@@ -29120,7 +29120,7 @@
    "lpo": 4.2,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 4.2,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29137,7 +29137,7 @@
    "lpo": 17.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 17.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29154,7 +29154,7 @@
    "lpo": 16000.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 16000.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29171,7 +29171,7 @@
    "lpo": 21000.0,
    "lpod": "2025-11-24",
    "avg180": null,
-   "avg12": 21000.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29182,13 +29182,13 @@
    ]
   },
   "FST-999-00375": {
-   "ew": 2.22,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 2.3,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 2.3,
    "lpod": "2026-04-14",
    "avg180": null,
-   "avg12": 2.15,
+   "avg12": 2.3,
    "npo": 2,
    "vend": [
     {
@@ -29199,9 +29199,9 @@
    ]
   },
   "FST-999-00872": {
-   "ew": 1.76,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.1%/mo \u2192 projected -5.4%",
-   "tpm": -1.9,
+   "ew": 1.7,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend -3.7%/mo \u2192 projected -9.4%",
+   "tpm": -3.3,
    "lpo": 1.8,
    "lpod": "2026-11-06",
    "avg180": 1.8,
@@ -29221,13 +29221,13 @@
    ]
   },
   "PNI-000-10043": {
-   "ew": 2728.63,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 2800.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 2800.0,
    "lpod": "2026-08-12",
    "avg180": 2800.0,
-   "avg12": 2500.0,
+   "avg12": 2800.0,
    "npo": 2,
    "vend": [
     {
@@ -29249,7 +29249,7 @@
    "lpo": 19250.0,
    "lpod": "2025-11-25",
    "avg180": null,
-   "avg12": 19250.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29260,9 +29260,9 @@
    ]
   },
   "TMP-000-00491": {
-   "ew": 11.79,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +4.2%/mo \u2192 projected +10.0%",
-   "tpm": 5.2,
+   "ew": 10.91,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
+   "tpm": null,
    "lpo": 14.0,
    "lpod": "2026-09-11",
    "avg180": 14.0,
@@ -29277,13 +29277,13 @@
    ]
   },
   "TMP-000-00492": {
-   "ew": 9.85,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +3.9%/mo \u2192 projected +10.0%",
-   "tpm": 4.5,
+   "ew": 9.89,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +27.5%/mo \u2192 projected +10.0%",
+   "tpm": 31.9,
    "lpo": 14.0,
    "lpod": "2026-09-11",
    "avg180": 8.0,
-   "avg12": 8.0,
+   "avg12": 6.25,
    "npo": 5,
    "vend": [
     {
@@ -29294,13 +29294,13 @@
    ]
   },
   "PKG-000-00144": {
-   "ew": 1513.3,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, 1 outlier(s) dropped, trend +1.3%/mo \u2192 projected +3.5%",
-   "tpm": 1.4,
+   "ew": 1606.82,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, 1 outlier(s) dropped, trend +3.6%/mo \u2192 projected +10.0%",
+   "tpm": 3.8,
    "lpo": 1500.0,
    "lpod": "2026-11-16",
    "avg180": 1500.0,
-   "avg12": 1500.0,
+   "avg12": 1475.0,
    "npo": 9,
    "vend": [
     {
@@ -29322,7 +29322,7 @@
    "lpo": 18320.0,
    "lpod": "2025-11-28",
    "avg180": null,
-   "avg12": 18320.0,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29333,13 +29333,13 @@
    ]
   },
   "SER-SOF-00002": {
-   "ew": 16520.11,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, 8 outlier(s) dropped, trend -3.6%/mo \u2192 projected -8.6%",
-   "tpm": -3.1,
+   "ew": 18552.26,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, 7 outlier(s) dropped, trend -20.3%/mo \u2192 projected -10.0%",
+   "tpm": -15.3,
    "lpo": 13800.0,
    "lpod": "2026-10-26",
    "avg180": 13800.0,
-   "avg12": 16900.0,
+   "avg12": 20000.0,
    "npo": 14,
    "vend": [
     {
@@ -29366,7 +29366,7 @@
    "lpo": 2.2,
    "lpod": "2025-11-29",
    "avg180": null,
-   "avg12": 2.2,
+   "avg12": null,
    "npo": 1,
    "vend": [
     {
@@ -29523,8 +29523,8 @@
    ]
   },
   "SER-ADM-00001": {
-   "ew": 26.41,
-   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, 31 outlier(s) dropped, trend -2.0%/mo \u2192 projected -3.3%",
+   "ew": 26.28,
+   "ewb": "age-weighted avg of 15 PO(s), half-life 90d, 31 outlier(s) dropped, trend -2.0%/mo \u2192 projected -3.8%",
    "tpm": -2.0,
    "lpo": 110.0,
    "lpod": "2026-10-31",
@@ -30209,8 +30209,8 @@
    ]
   },
   "FST-999-00053": {
-   "ew": 5.44,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -9.6%",
+   "ew": 5.42,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -10.0%",
    "tpm": -2.1,
    "lpo": 5.4,
    "lpod": "2026-10-29",
@@ -30277,8 +30277,8 @@
    ]
   },
   "FST-999-00554": {
-   "ew": 8.6,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +6.3%",
+   "ew": 8.62,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +6.6%",
    "tpm": 1.6,
    "lpo": 8.0,
    "lpod": "2026-10-07",
@@ -30328,8 +30328,8 @@
    ]
   },
   "CMP-444-00456": {
-   "ew": 176.82,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +6.7%",
+   "ew": 177.31,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +7.0%",
    "tpm": 1.3,
    "lpo": 172.0,
    "lpod": "2026-09-02",
@@ -30457,8 +30457,8 @@
    ]
   },
   "CC-555-00409": {
-   "ew": 382.65,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +4.3%",
+   "ew": 383.93,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.5%/mo \u2192 projected +4.7%",
    "tpm": 1.6,
    "lpo": 375.0,
    "lpod": "2026-11-17",
@@ -30474,8 +30474,8 @@
    ]
   },
   "CF-555-00903": {
-   "ew": 14.8,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +6.1%",
+   "ew": 14.86,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.9%/mo \u2192 projected +6.6%",
    "tpm": 2.1,
    "lpo": 15.0,
    "lpod": "2026-11-17",
@@ -30501,8 +30501,8 @@
    ]
   },
   "CF-555-00904": {
-   "ew": 11.8,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +7.8%",
+   "ew": 11.86,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +8.4%",
    "tpm": 2.7,
    "lpo": 12.0,
    "lpod": "2026-11-17",
@@ -31917,7 +31917,7 @@
    "tpm": 7.0,
    "lpo": 14.0,
    "lpod": "2026-09-11",
-   "avg180": 9.25,
+   "avg180": 14.0,
    "avg12": 6.25,
    "npo": 4,
    "vend": [
@@ -32172,8 +32172,8 @@
    ]
   },
   "FST-999-00873": {
-   "ew": 1.95,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -3.8%/mo \u2192 projected -5.5%",
+   "ew": 1.93,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -3.8%/mo \u2192 projected -6.4%",
    "tpm": -3.3,
    "lpo": 2.0,
    "lpod": "2026-11-06",
@@ -32758,8 +32758,8 @@
    ]
   },
   "INS-666-00060": {
-   "ew": 873.4,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +7.7%",
+   "ew": 877.49,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.2%/mo \u2192 projected +8.2%",
    "tpm": 2.3,
    "lpo": 820.0,
    "lpod": "2026-09-11",
@@ -33464,7 +33464,7 @@
    "tpm": null,
    "lpo": 63.0,
    "lpod": "2026-11-06",
-   "avg180": 64.0,
+   "avg180": 63.0,
    "avg12": 63.0,
    "npo": 3,
    "vend": [
@@ -34786,8 +34786,8 @@
    ]
   },
   "OFF-SPL-00015": {
-   "ew": 81.29,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +3.8%",
+   "ew": 81.52,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, trend +1.3%/mo \u2192 projected +4.1%",
    "tpm": 1.3,
    "lpo": 80.0,
    "lpod": "2026-11-13",
@@ -35748,18 +35748,18 @@
   },
   "PRD-SPL-00428": {
    "ew": 32.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 32.0,
-   "lpod": "2026-11-12",
+   "lpod": "2026-11-24",
    "avg180": 32.0,
    "avg12": 32.0,
-   "npo": 2,
+   "npo": 3,
    "vend": [
     {
      "n": "Peenya Industrial Gases Pvt Ltd",
      "p": 32.0,
-     "d": "2026-11-12"
+     "d": "2026-11-24"
     }
    ]
   },
@@ -36380,19 +36380,19 @@
    ]
   },
   "HNT-707-00099": {
-   "ew": 1850.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 1940.97,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 1850.0,
-   "lpod": "2026-02-03",
-   "avg180": null,
-   "avg12": 1850.0,
-   "npo": 1,
+   "lpo": 1950.0,
+   "lpod": "2026-11-30",
+   "avg180": 1950.0,
+   "avg12": 1900.0,
+   "npo": 2,
    "vend": [
     {
      "n": "Azeez Trading Company",
-     "p": 1850.0,
-     "d": "2026-02-03"
+     "p": 1950.0,
+     "d": "2026-11-30"
     }
    ]
   },
@@ -37961,19 +37961,19 @@
    ]
   },
   "PNI-000-10112": {
-   "ew": 38500.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 47061.18,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 38500.0,
-   "lpod": "2026-02-14",
-   "avg180": null,
-   "avg12": 38500.0,
-   "npo": 1,
+   "lpo": 48000.0,
+   "lpod": "2026-11-28",
+   "avg180": 48000.0,
+   "avg12": 43250.0,
+   "npo": 2,
    "vend": [
     {
      "n": "Space Storage Solutions Pvt ltd",
-     "p": 38500.0,
-     "d": "2026-02-14"
+     "p": 48000.0,
+     "d": "2026-11-28"
     }
    ]
   },
@@ -38418,8 +38418,8 @@
    ]
   },
   "CH-303-00032": {
-   "ew": 424.9,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +3.1%",
+   "ew": 425.88,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +1.0%/mo \u2192 projected +3.4%",
    "tpm": 1.0,
    "lpo": 414.0,
    "lpod": "2026-10-07",
@@ -39157,19 +39157,19 @@
    ]
   },
   "TMP-000-00534": {
-   "ew": 1.84,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": 0.4,
+   "ew": 1.87,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.7,
    "lpo": 2.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-26",
    "avg180": 2.0,
    "avg12": 2.0,
-   "npo": 11,
+   "npo": 12,
    "vend": [
     {
      "n": "Ranganatha Industries",
      "p": 2.0,
-     "d": "2026-10-05"
+     "d": "2026-11-26"
     },
     {
      "n": "Kinelectro Lines India Pvt Ltd",
@@ -39179,19 +39179,19 @@
    ]
   },
   "TMP-000-00535": {
-   "ew": 1.84,
-   "ewb": "age-weighted avg of 11 PO(s), half-life 90d",
-   "tpm": 0.4,
+   "ew": 1.87,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d",
+   "tpm": 0.7,
    "lpo": 2.0,
-   "lpod": "2026-10-05",
+   "lpod": "2026-11-26",
    "avg180": 2.0,
    "avg12": 2.0,
-   "npo": 11,
+   "npo": 12,
    "vend": [
     {
      "n": "Ranganatha Industries",
      "p": 2.0,
-     "d": "2026-10-05"
+     "d": "2026-11-26"
     },
     {
      "n": "Kinelectro Lines India Pvt Ltd",
@@ -39257,7 +39257,7 @@
    "tpm": null,
    "lpo": 1125.0,
    "lpod": "2026-10-08",
-   "avg180": 2550.0,
+   "avg180": 1125.0,
    "avg12": 1125.0,
    "npo": 5,
    "vend": [
@@ -39918,19 +39918,19 @@
    ]
   },
   "SER-ADM-00011": {
-   "ew": 1223.99,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 1685.93,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 1239.79,
-   "lpod": "2026-08-25",
-   "avg180": 1239.79,
-   "avg12": 1201.71,
-   "npo": 2,
+   "lpo": 1972.92,
+   "lpod": "2026-11-25",
+   "avg180": 1606.36,
+   "avg12": 1239.79,
+   "npo": 3,
    "vend": [
     {
      "n": "Agrawal Metal Works Pvt. Ltd.",
-     "p": 1239.79,
-     "d": "2026-08-25"
+     "p": 1972.92,
+     "d": "2026-11-25"
     }
    ]
   },
@@ -40309,8 +40309,8 @@
    ]
   },
   "CH-303-00004": {
-   "ew": 186.86,
-   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +2.7%/mo \u2192 projected +7.8%",
+   "ew": 187.94,
+   "ewb": "age-weighted avg of 12 PO(s), half-life 90d, trend +2.7%/mo \u2192 projected +8.4%",
    "tpm": 2.8,
    "lpo": 195.0,
    "lpod": "2026-11-13",
@@ -41804,8 +41804,8 @@
    ]
   },
   "FST-999-01032": {
-   "ew": 7.71,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.8%/mo \u2192 projected -5.9%",
+   "ew": 7.66,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.8%/mo \u2192 projected -6.5%",
    "tpm": -2.7,
    "lpo": 8.0,
    "lpod": "2026-11-05",
@@ -41894,8 +41894,8 @@
    ]
   },
   "INS-666-00354": {
-   "ew": 13.27,
-   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.1%/mo \u2192 projected -2.4%",
+   "ew": 13.23,
+   "ewb": "age-weighted avg of 10 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.1%/mo \u2192 projected -2.6%",
    "tpm": -1.1,
    "lpo": 14.0,
    "lpod": "2026-11-04",
@@ -42643,8 +42643,8 @@
    ]
   },
   "CC-555-00448": {
-   "ew": 131.57,
-   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend -1.2%/mo \u2192 projected -3.0%",
+   "ew": 131.2,
+   "ewb": "age-weighted avg of 14 PO(s), half-life 90d, trend -1.2%/mo \u2192 projected -3.3%",
    "tpm": -1.2,
    "lpo": 135.0,
    "lpod": "2026-11-17",
@@ -42969,7 +42969,7 @@
    "tpm": null,
    "lpo": 8.0,
    "lpod": "2026-05-30",
-   "avg180": 8.0,
+   "avg180": null,
    "avg12": 8.0,
    "npo": 3,
    "vend": [
@@ -44512,7 +44512,7 @@
    "tpm": null,
    "lpo": 2176.0,
    "lpod": "2026-05-27",
-   "avg180": 2176.0,
+   "avg180": null,
    "avg12": 2176.0,
    "npo": 1,
    "vend": [
@@ -44529,7 +44529,7 @@
    "tpm": null,
    "lpo": 1200.0,
    "lpod": "2026-05-29",
-   "avg180": 28000.0,
+   "avg180": null,
    "avg12": 28000.0,
    "npo": 4,
    "vend": [
@@ -44556,7 +44556,7 @@
    "tpm": null,
    "lpo": 1595.1,
    "lpod": "2026-10-03",
-   "avg180": 1502.45,
+   "avg180": 1548.78,
    "avg12": 1502.45,
    "npo": 3,
    "vend": [
@@ -44590,7 +44590,7 @@
    "tpm": null,
    "lpo": 2125.0,
    "lpod": "2026-05-29",
-   "avg180": 2125.0,
+   "avg180": null,
    "avg12": 2125.0,
    "npo": 1,
    "vend": [
@@ -44607,7 +44607,7 @@
    "tpm": 29.9,
    "lpo": 14.0,
    "lpod": "2026-09-11",
-   "avg180": 6.25,
+   "avg180": 8.0,
    "avg12": 6.25,
    "npo": 4,
    "vend": [
@@ -44624,7 +44624,7 @@
    "tpm": null,
    "lpo": 4250.0,
    "lpod": "2026-06-01",
-   "avg180": 4250.0,
+   "avg180": null,
    "avg12": 4250.0,
    "npo": 1,
    "vend": [
@@ -44641,7 +44641,7 @@
    "tpm": null,
    "lpo": 2810.0,
    "lpod": "2026-06-02",
-   "avg180": 2810.0,
+   "avg180": null,
    "avg12": 2810.0,
    "npo": 1,
    "vend": [
@@ -44658,7 +44658,7 @@
    "tpm": null,
    "lpo": 7416.0,
    "lpod": "2026-06-02",
-   "avg180": 7416.0,
+   "avg180": null,
    "avg12": 7416.0,
    "npo": 1,
    "vend": [
@@ -44675,7 +44675,7 @@
    "tpm": null,
    "lpo": 2384.0,
    "lpod": "2026-06-02",
-   "avg180": 2384.0,
+   "avg180": null,
    "avg12": 2384.0,
    "npo": 1,
    "vend": [
@@ -44692,7 +44692,7 @@
    "tpm": null,
    "lpo": 4100.0,
    "lpod": "2026-06-02",
-   "avg180": 4100.0,
+   "avg180": null,
    "avg12": 4100.0,
    "npo": 1,
    "vend": [
@@ -44709,7 +44709,7 @@
    "tpm": null,
    "lpo": 182.0,
    "lpod": "2026-06-02",
-   "avg180": 182.0,
+   "avg180": null,
    "avg12": 182.0,
    "npo": 1,
    "vend": [
@@ -44721,19 +44721,19 @@
    ]
   },
   "MEA-000-10305": {
-   "ew": 600.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 798.44,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 600.0,
-   "lpod": "2026-06-02",
-   "avg180": 600.0,
-   "avg12": 600.0,
-   "npo": 1,
+   "lpo": 850.0,
+   "lpod": "2026-11-24",
+   "avg180": 850.0,
+   "avg12": 725.0,
+   "npo": 2,
    "vend": [
     {
      "n": "KATZE TECHNOLOGIES",
-     "p": 600.0,
-     "d": "2026-06-02"
+     "p": 850.0,
+     "d": "2026-11-24"
     }
    ]
   },
@@ -44760,7 +44760,7 @@
    "tpm": null,
    "lpo": 100.0,
    "lpod": "2026-06-02",
-   "avg180": 100.0,
+   "avg180": null,
    "avg12": 100.0,
    "npo": 1,
    "vend": [
@@ -44777,7 +44777,7 @@
    "tpm": null,
    "lpo": 80.0,
    "lpod": "2026-06-02",
-   "avg180": 80.0,
+   "avg180": null,
    "avg12": 80.0,
    "npo": 1,
    "vend": [
@@ -44794,7 +44794,7 @@
    "tpm": null,
    "lpo": 14500.0,
    "lpod": "2026-06-02",
-   "avg180": 14500.0,
+   "avg180": null,
    "avg12": 14500.0,
    "npo": 1,
    "vend": [
@@ -44811,7 +44811,7 @@
    "tpm": null,
    "lpo": 160.0,
    "lpod": "2026-06-02",
-   "avg180": 160.0,
+   "avg180": null,
    "avg12": 160.0,
    "npo": 1,
    "vend": [
@@ -44828,7 +44828,7 @@
    "tpm": null,
    "lpo": 64000.0,
    "lpod": "2026-06-02",
-   "avg180": 64000.0,
+   "avg180": null,
    "avg12": 64000.0,
    "npo": 1,
    "vend": [
@@ -44840,19 +44840,19 @@
    ]
   },
   "CC-555-00455": {
-   "ew": 206.27,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.7%",
-   "tpm": 1.6,
-   "lpo": 204.0,
-   "lpod": "2026-10-31",
-   "avg180": 192.0,
-   "avg12": 192.0,
-   "npo": 7,
+   "ew": 208.23,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.5%",
+   "tpm": 1.7,
+   "lpo": 209.5,
+   "lpod": "2026-11-28",
+   "avg180": 204.0,
+   "avg12": 198.0,
+   "npo": 8,
    "vend": [
     {
      "n": "Manly Silicon Steel Pvt. Ltd.",
-     "p": 204.0,
-     "d": "2026-10-31"
+     "p": 209.5,
+     "d": "2026-11-28"
     },
     {
      "n": "GALAXY STAMPING PRIVATE LIMITED",
@@ -44862,19 +44862,19 @@
    ]
   },
   "CC-555-00456": {
-   "ew": 207.27,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.8%",
+   "ew": 208.77,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.6%",
    "tpm": 1.7,
-   "lpo": 204.0,
-   "lpod": "2026-10-31",
-   "avg180": 198.0,
-   "avg12": 198.0,
-   "npo": 8,
+   "lpo": 209.5,
+   "lpod": "2026-11-28",
+   "avg180": 204.0,
+   "avg12": 204.0,
+   "npo": 9,
    "vend": [
     {
      "n": "Manly Silicon Steel Pvt. Ltd.",
-     "p": 204.0,
-     "d": "2026-10-31"
+     "p": 209.5,
+     "d": "2026-11-28"
     },
     {
      "n": "GALAXY STAMPING PRIVATE LIMITED",
@@ -44884,19 +44884,19 @@
    ]
   },
   "CC-555-00457": {
-   "ew": 207.27,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.8%",
+   "ew": 208.77,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.6%",
    "tpm": 1.7,
-   "lpo": 204.0,
-   "lpod": "2026-10-31",
-   "avg180": 198.0,
-   "avg12": 198.0,
-   "npo": 8,
+   "lpo": 209.5,
+   "lpod": "2026-11-28",
+   "avg180": 204.0,
+   "avg12": 204.0,
+   "npo": 9,
    "vend": [
     {
      "n": "Manly Silicon Steel Pvt. Ltd.",
-     "p": 204.0,
-     "d": "2026-10-31"
+     "p": 209.5,
+     "d": "2026-11-28"
     },
     {
      "n": "GALAXY STAMPING PRIVATE LIMITED",
@@ -44906,19 +44906,19 @@
    ]
   },
   "CC-555-00458": {
-   "ew": 207.27,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +1.6%/mo \u2192 projected +3.8%",
+   "ew": 208.77,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.6%",
    "tpm": 1.7,
-   "lpo": 204.0,
-   "lpod": "2026-10-31",
-   "avg180": 198.0,
-   "avg12": 198.0,
-   "npo": 8,
+   "lpo": 209.5,
+   "lpod": "2026-11-28",
+   "avg180": 204.0,
+   "avg12": 204.0,
+   "npo": 9,
    "vend": [
     {
      "n": "Manly Silicon Steel Pvt. Ltd.",
-     "p": 204.0,
-     "d": "2026-10-31"
+     "p": 209.5,
+     "d": "2026-11-28"
     },
     {
      "n": "GALAXY STAMPING PRIVATE LIMITED",
@@ -44933,7 +44933,7 @@
    "tpm": null,
    "lpo": 953.0,
    "lpod": "2026-06-02",
-   "avg180": 953.0,
+   "avg180": null,
    "avg12": 953.0,
    "npo": 1,
    "vend": [
@@ -44950,7 +44950,7 @@
    "tpm": null,
    "lpo": 552.0,
    "lpod": "2026-06-02",
-   "avg180": 552.0,
+   "avg180": null,
    "avg12": 552.0,
    "npo": 1,
    "vend": [
@@ -45120,8 +45120,8 @@
    ]
   },
   "CU-222-00427": {
-   "ew": 1633.76,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +6.8%",
+   "ew": 1642.33,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +2.4%/mo \u2192 projected +7.4%",
    "tpm": 2.5,
    "lpo": 1485.0,
    "lpod": "2026-09-26",
@@ -45160,18 +45160,18 @@
   },
   "CF-555-00967": {
    "ew": 710.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 710.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-28",
    "avg180": 710.0,
    "avg12": 710.0,
-   "npo": 2,
+   "npo": 3,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 710.0,
-     "d": "2026-10-14"
+     "d": "2026-11-28"
     }
    ]
   },
@@ -45351,8 +45351,8 @@
    ]
   },
   "SER-TPT-00008": {
-   "ew": 74613.84,
-   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, 2 outlier(s) dropped, trend +2.9%/mo \u2192 projected +9.0%",
+   "ew": 75067.88,
+   "ewb": "age-weighted avg of 17 PO(s), half-life 90d, 2 outlier(s) dropped, trend +2.9%/mo \u2192 projected +9.6%",
    "tpm": 2.9,
    "lpo": 185400.0,
    "lpod": "2026-11-20",
@@ -45378,8 +45378,8 @@
    ]
   },
   "SER-TPT-00007": {
-   "ew": 4355.96,
-   "ewb": "age-weighted avg of 51 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.2%/mo \u2192 projected -2.3%",
+   "ew": 4343.84,
+   "ewb": "age-weighted avg of 51 PO(s), half-life 90d, 1 outlier(s) dropped, trend -1.2%/mo \u2192 projected -2.6%",
    "tpm": -1.2,
    "lpo": 2500.0,
    "lpod": "2026-11-06",
@@ -46108,69 +46108,69 @@
   },
   "CF-555-00969": {
    "ew": 727.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 727.0,
-   "lpod": "2026-10-15",
+   "lpod": "2026-11-28",
    "avg180": 727.0,
    "avg12": 727.0,
-   "npo": 4,
+   "npo": 5,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 727.0,
-     "d": "2026-10-15"
+     "d": "2026-11-28"
     }
    ]
   },
   "CF-555-00970": {
    "ew": 744.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 744.0,
-   "lpod": "2026-10-15",
+   "lpod": "2026-11-28",
    "avg180": 744.0,
    "avg12": 744.0,
-   "npo": 4,
+   "npo": 5,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 744.0,
-     "d": "2026-10-15"
+     "d": "2026-11-28"
     }
    ]
   },
   "CF-555-00971": {
    "ew": 877.0,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 877.0,
-   "lpod": "2026-10-15",
+   "lpod": "2026-11-28",
    "avg180": 877.0,
    "avg12": 877.0,
-   "npo": 4,
+   "npo": 5,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 877.0,
-     "d": "2026-10-15"
+     "d": "2026-11-28"
     }
    ]
   },
   "CF-555-00972": {
-   "ew": 581.38,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +12.5%/mo \u2192 projected +10.0%",
-   "tpm": 13.6,
+   "ew": 613.51,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +8.4%/mo \u2192 projected +10.0%",
+   "tpm": 9.2,
    "lpo": 608.0,
-   "lpod": "2026-10-15",
-   "avg180": 488.0,
-   "avg12": 488.0,
-   "npo": 4,
+   "lpod": "2026-11-28",
+   "avg180": 608.0,
+   "avg12": 608.0,
+   "npo": 5,
    "vend": [
     {
      "n": "GKX ENGINEERINGS INDIA",
      "p": 608.0,
-     "d": "2026-10-15"
+     "d": "2026-11-28"
     }
    ]
   },
@@ -46209,19 +46209,19 @@
    ]
   },
   "TMP-000-00565": {
-   "ew": 279.6,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend +10.1%/mo \u2192 projected +10.0%",
-   "tpm": 10.4,
+   "ew": 269.84,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend +3.8%/mo \u2192 projected +9.8%",
+   "tpm": 3.8,
    "lpo": 220.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-28",
    "avg180": 220.0,
    "avg12": 220.0,
-   "npo": 7,
+   "npo": 8,
    "vend": [
     {
      "n": "Ranganatha Industries",
      "p": 220.0,
-     "d": "2026-10-14"
+     "d": "2026-11-28"
     },
     {
      "n": "Kinelectro Lines India Pvt Ltd",
@@ -46231,19 +46231,19 @@
    ]
   },
   "CMP-444-00650": {
-   "ew": 163.88,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -13.1%/mo \u2192 projected -10.0%",
-   "tpm": -12.4,
-   "lpo": 274.0,
-   "lpod": "2026-10-14",
-   "avg180": 130.0,
-   "avg12": 130.0,
-   "npo": 7,
+   "ew": 194.24,
+   "ewb": "age-weighted avg of 8 PO(s), half-life 90d, trend -2.4%/mo \u2192 projected -5.3%",
+   "tpm": -2.4,
+   "lpo": 286.0,
+   "lpod": "2026-11-28",
+   "avg180": 202.0,
+   "avg12": 202.0,
+   "npo": 8,
    "vend": [
     {
      "n": "SUNRISE FIBRE GLASS INDUSTRIES",
-     "p": 274.0,
-     "d": "2026-10-14"
+     "p": 286.0,
+     "d": "2026-11-28"
     },
     {
      "n": "Vijay Trading Corporation",
@@ -46253,19 +46253,19 @@
    ]
   },
   "CMP-444-00677": {
-   "ew": 529.0,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
-   "lpo": 529.0,
-   "lpod": "2026-10-14",
+   "ew": 651.74,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend +3.9%/mo \u2192 projected +7.5%",
+   "tpm": 4.2,
+   "lpo": 705.0,
+   "lpod": "2026-11-28",
    "avg180": 529.0,
    "avg12": 529.0,
-   "npo": 3,
+   "npo": 4,
    "vend": [
     {
      "n": "SUNRISE FIBRE GLASS INDUSTRIES",
-     "p": 529.0,
-     "d": "2026-10-14"
+     "p": 705.0,
+     "d": "2026-11-28"
     }
    ]
   },
@@ -46375,8 +46375,8 @@
    ]
   },
   "FST-999-00705": {
-   "ew": 3.06,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +3.8%",
+   "ew": 3.07,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend +1.7%/mo \u2192 projected +4.2%",
    "tpm": 1.7,
    "lpo": 3.0,
    "lpod": "2026-10-29",
@@ -46494,19 +46494,19 @@
    ]
   },
   "CMP-444-00138": {
-   "ew": 290.66,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
-   "tpm": -0.4,
+   "ew": 290.54,
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
+   "tpm": -0.3,
    "lpo": 290.0,
-   "lpod": "2026-11-06",
+   "lpod": "2026-11-28",
    "avg180": 290.0,
    "avg12": 290.0,
-   "npo": 8,
+   "npo": 9,
    "vend": [
     {
      "n": "Vijay Trading Corporation",
      "p": 290.0,
-     "d": "2026-11-06"
+     "d": "2026-11-28"
     },
     {
      "n": "FIBERLINK COMPOSITES PRIVATE LIMITED",
@@ -46640,8 +46640,8 @@
    ]
   },
   "AL-222-00059": {
-   "ew": 465.86,
-   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.0%/mo \u2192 projected -6.0%",
+   "ew": 463.53,
+   "ewb": "age-weighted avg of 7 PO(s), half-life 90d, trend -2.0%/mo \u2192 projected -6.5%",
    "tpm": -2.0,
    "lpo": 490.0,
    "lpod": "2026-09-15",
@@ -46910,8 +46910,8 @@
    ]
   },
   "MFS-111-00169": {
-   "ew": 58249.71,
-   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +3.1%/mo \u2192 projected +9.2%",
+   "ew": 58631.29,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d, trend +3.1%/mo \u2192 projected +9.9%",
    "tpm": 3.1,
    "lpo": 54500.0,
    "lpod": "2026-10-15",
@@ -46984,18 +46984,18 @@
   },
   "EL-777-00722": {
    "ew": 245.0,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 245.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-28",
    "avg180": 245.0,
    "avg12": 245.0,
-   "npo": 3,
+   "npo": 4,
    "vend": [
     {
      "n": "VISHNUPRIYA INDUSTRIAL SOLUTIONS",
      "p": 245.0,
-     "d": "2026-10-14"
+     "d": "2026-11-28"
     }
    ]
   },
@@ -48289,15 +48289,20 @@
    ]
   },
   "CU-222-00074": {
-   "ew": 1552.15,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
-   "lpo": 1585.0,
-   "lpod": "2026-09-07",
-   "avg180": 1585.0,
-   "avg12": 1585.0,
-   "npo": 3,
+   "ew": 1358.64,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d, trend -2.8%/mo \u2192 projected -5.5%",
+   "tpm": -2.7,
+   "lpo": 1280.0,
+   "lpod": "2026-11-28",
+   "avg180": 1515.0,
+   "avg12": 1515.0,
+   "npo": 4,
    "vend": [
+    {
+     "n": "DEVRA OVERSEAS LLP",
+     "p": 1280.0,
+     "d": "2026-11-28"
+    },
     {
      "n": "METALCO EXTRUSIONS GLOBAL LLP",
      "p": 1585.0,
@@ -49057,36 +49062,36 @@
    ]
   },
   "CH-303-00047": {
-   "ew": 325.28,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.2,
-   "lpo": 330.0,
-   "lpod": "2026-10-05",
+   "ew": 322.68,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": -0.4,
+   "lpo": 310.0,
+   "lpod": "2026-11-28",
    "avg180": 330.0,
    "avg12": 330.0,
-   "npo": 4,
+   "npo": 6,
    "vend": [
     {
      "n": "CHETAK MANUFACTURING CO.",
-     "p": 330.0,
-     "d": "2026-10-05"
+     "p": 310.0,
+     "d": "2026-11-28"
     }
    ]
   },
   "CH-303-00048": {
-   "ew": 245.28,
-   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
-   "tpm": 0.3,
-   "lpo": 250.0,
-   "lpod": "2026-10-05",
+   "ew": 242.68,
+   "ewb": "age-weighted avg of 6 PO(s), half-life 90d",
+   "tpm": -0.5,
+   "lpo": 230.0,
+   "lpod": "2026-11-28",
    "avg180": 250.0,
    "avg12": 250.0,
-   "npo": 4,
+   "npo": 6,
    "vend": [
     {
      "n": "CHETAK MANUFACTURING CO.",
-     "p": 250.0,
-     "d": "2026-10-05"
+     "p": 230.0,
+     "d": "2026-11-28"
     }
    ]
   },
@@ -51533,19 +51538,19 @@
    ]
   },
   "CMP-444-00693": {
-   "ew": 630.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 655.63,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 630.0,
-   "lpod": "2026-10-14",
+   "lpo": 685.0,
+   "lpod": "2026-11-28",
    "avg180": 630.0,
    "avg12": 630.0,
-   "npo": 2,
+   "npo": 3,
    "vend": [
     {
      "n": "SUNRISE FIBRE GLASS INDUSTRIES",
-     "p": 630.0,
-     "d": "2026-10-14"
+     "p": 685.0,
+     "d": "2026-11-28"
     }
    ]
   },
@@ -51941,8 +51946,8 @@
    ]
   },
   "PKG-000-00030": {
-   "ew": 433.27,
-   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -4.0%/mo \u2192 projected -6.7%",
+   "ew": 429.01,
+   "ewb": "age-weighted avg of 5 PO(s), half-life 90d, trend -4.0%/mo \u2192 projected -7.7%",
    "tpm": -3.9,
    "lpo": 450.0,
    "lpod": "2026-11-19",
@@ -52355,18 +52360,18 @@
   },
   "EL-777-00769": {
    "ew": 11.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 11.0,
-   "lpod": "2026-11-12",
+   "lpod": "2026-11-28",
    "avg180": 11.0,
    "avg12": 11.0,
-   "npo": 2,
+   "npo": 3,
    "vend": [
     {
      "n": "MODEL ELECTRICALS",
      "p": 11.0,
-     "d": "2026-11-12"
+     "d": "2026-11-28"
     }
    ]
   },
@@ -52576,18 +52581,18 @@
   },
   "MFS-111-00175": {
    "ew": 275.0,
-   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
-   "tpm": null,
+   "ewb": "age-weighted avg of 4 PO(s), half-life 90d",
+   "tpm": 0.0,
    "lpo": 275.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-28",
    "avg180": 275.0,
    "avg12": 275.0,
-   "npo": 3,
+   "npo": 4,
    "vend": [
     {
      "n": "S V ELECTRONICS",
      "p": 275.0,
-     "d": "2026-10-14"
+     "d": "2026-11-28"
     }
    ]
   },
@@ -53528,18 +53533,18 @@
   },
   "EL-777-00779": {
    "ew": 570.0,
-   "ewb": "age-weighted avg of 8 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 9 PO(s), half-life 90d",
    "tpm": 0.0,
    "lpo": 570.0,
-   "lpod": "2026-11-23",
+   "lpod": "2026-11-24",
    "avg180": 570.0,
    "avg12": 570.0,
-   "npo": 8,
+   "npo": 9,
    "vend": [
     {
      "n": "NAINA SEMICONDUCTOR LIMITED",
      "p": 570.0,
-     "d": "2026-11-23"
+     "d": "2026-11-24"
     }
    ]
   },
@@ -53561,19 +53566,19 @@
    ]
   },
   "EL-777-00776": {
-   "ew": 267.75,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 286.75,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 267.75,
-   "lpod": "2026-09-11",
-   "avg180": 267.75,
-   "avg12": 267.75,
-   "npo": 1,
+   "lpo": 297.5,
+   "lpod": "2026-11-24",
+   "avg180": 282.62,
+   "avg12": 282.62,
+   "npo": 2,
    "vend": [
     {
      "n": "MULTICONNECT SYSTEMS",
-     "p": 267.75,
-     "d": "2026-09-11"
+     "p": 297.5,
+     "d": "2026-11-24"
     }
    ]
   },
@@ -53839,18 +53844,18 @@
   },
   "EL-777-00800": {
    "ew": 159.15,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 159.15,
-   "lpod": "2026-09-16",
+   "lpod": "2026-11-27",
    "avg180": 159.15,
    "avg12": 159.15,
-   "npo": 1,
+   "npo": 2,
    "vend": [
     {
      "n": "ALLIANCE CONTROLS PRIVATE LIMITED",
      "p": 159.15,
-     "d": "2026-09-16"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -53992,18 +53997,18 @@
   },
   "CU-222-00461": {
    "ew": 361.85,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 361.85,
-   "lpod": "2026-09-16",
+   "lpod": "2026-11-27",
    "avg180": 361.85,
    "avg12": 361.85,
-   "npo": 1,
+   "npo": 2,
    "vend": [
     {
      "n": "ALLIANCE CONTROLS PRIVATE LIMITED",
      "p": 361.85,
-     "d": "2026-09-16"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -54043,18 +54048,18 @@
   },
   "CU-222-00464": {
    "ew": 85.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 85.0,
-   "lpod": "2026-09-16",
+   "lpod": "2026-11-27",
    "avg180": 85.0,
    "avg12": 85.0,
-   "npo": 1,
+   "npo": 2,
    "vend": [
     {
      "n": "ALLIANCE CONTROLS PRIVATE LIMITED",
      "p": 85.0,
-     "d": "2026-09-16"
+     "d": "2026-11-27"
     }
    ]
   },
@@ -55283,19 +55288,19 @@
    ]
   },
   "FST-999-01070": {
-   "ew": 4.56,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 5.0,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 5.64,
-   "lpod": "2026-11-04",
-   "avg180": 4.32,
-   "avg12": 4.32,
-   "npo": 2,
+   "lpod": "2026-11-24",
+   "avg180": 5.64,
+   "avg12": 5.64,
+   "npo": 3,
    "vend": [
     {
      "n": "EVERY SPARE PARTS",
      "p": 5.64,
-     "d": "2026-11-04"
+     "d": "2026-11-24"
     },
     {
      "n": "Amar Radio Corporation",
@@ -56850,15 +56855,20 @@
    ]
   },
   "MFS-111-00178": {
-   "ew": 7085.18,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ew": 6144.42,
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 9250.0,
-   "lpod": "2026-11-11",
-   "avg180": 6625.0,
-   "avg12": 6625.0,
-   "npo": 2,
+   "lpo": 4740.0,
+   "lpod": "2026-11-28",
+   "avg180": 4740.0,
+   "avg12": 4740.0,
+   "npo": 3,
    "vend": [
+    {
+     "n": "KRISHNA POLYMERS",
+     "p": 4740.0,
+     "d": "2026-11-28"
+    },
     {
      "n": "BARODA BUSHINGS & INSULATORS PRIVATE LIMITED",
      "p": 9250.0,
@@ -57280,15 +57290,20 @@
    ]
   },
   "CC-555-00491": {
-   "ew": 140.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 138.79,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 140.0,
-   "lpod": "2026-10-03",
-   "avg180": 140.0,
-   "avg12": 140.0,
-   "npo": 1,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 139.0,
+   "avg12": 139.0,
+   "npo": 2,
    "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    },
     {
      "n": "Evergreen Metal Works",
      "p": 140.0,
@@ -57297,15 +57312,20 @@
    ]
   },
   "CC-555-00492": {
-   "ew": 140.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 138.79,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 140.0,
-   "lpod": "2026-10-03",
-   "avg180": 140.0,
-   "avg12": 140.0,
-   "npo": 1,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 139.0,
+   "avg12": 139.0,
+   "npo": 2,
    "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    },
     {
      "n": "Evergreen Metal Works",
      "p": 140.0,
@@ -57314,15 +57334,20 @@
    ]
   },
   "CC-555-00493": {
-   "ew": 140.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 138.79,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 140.0,
-   "lpod": "2026-10-03",
-   "avg180": 140.0,
-   "avg12": 140.0,
-   "npo": 1,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 139.0,
+   "avg12": 139.0,
+   "npo": 2,
    "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    },
     {
      "n": "Evergreen Metal Works",
      "p": 140.0,
@@ -58080,18 +58105,18 @@
   },
   "FST-999-01102": {
    "ew": 29.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 29.0,
-   "lpod": "2026-10-14",
+   "lpod": "2026-11-24",
    "avg180": 29.0,
    "avg12": 29.0,
-   "npo": 1,
+   "npo": 2,
    "vend": [
     {
      "n": "ENERGY MATTERS",
      "p": 29.0,
-     "d": "2026-10-14"
+     "d": "2026-11-24"
     }
    ]
   },
@@ -58148,18 +58173,18 @@
   },
   "WD-909-00046": {
    "ew": 1710.0,
-   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "ewb": "age-weighted avg of 3 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1710.0,
-   "lpod": "2026-10-15",
+   "lpod": "2026-11-25",
    "avg180": 1710.0,
    "avg12": 1710.0,
-   "npo": 2,
+   "npo": 3,
    "vend": [
     {
      "n": "Sri Raghava Wood Industry",
      "p": 1710.0,
-     "d": "2026-10-15"
+     "d": "2026-11-25"
     }
    ]
   },
@@ -58674,18 +58699,18 @@
    ]
   },
   "EL-777-00803": {
-   "ew": 220.0,
+   "ew": 240.0,
    "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 220.0,
+   "lpo": 240.0,
    "lpod": "2026-10-28",
-   "avg180": 220.0,
-   "avg12": 220.0,
+   "avg180": 240.0,
+   "avg12": 240.0,
    "npo": 1,
    "vend": [
     {
      "n": "SANJAY ENTERPRISES",
-     "p": 220.0,
+     "p": 240.0,
      "d": "2026-10-28"
     }
    ]
@@ -58776,19 +58801,19 @@
    ]
   },
   "FST-999-00298": {
-   "ew": 17.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 14.22,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 17.0,
-   "lpod": "2026-10-29",
-   "avg180": 17.0,
-   "avg12": 17.0,
-   "npo": 1,
+   "lpo": 12.0,
+   "lpod": "2026-11-27",
+   "avg180": 14.5,
+   "avg12": 14.5,
+   "npo": 2,
    "vend": [
     {
      "n": "Shree Kuladevata Enterprises",
-     "p": 17.0,
-     "d": "2026-10-29"
+     "p": 12.0,
+     "d": "2026-11-27"
     }
    ]
   },
@@ -60061,15 +60086,20 @@
    ]
   },
   "MFS-111-00180": {
-   "ew": 7850.0,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 5772.53,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
-   "lpo": 7850.0,
-   "lpod": "2026-11-11",
-   "avg180": 7850.0,
-   "avg12": 7850.0,
-   "npo": 1,
+   "lpo": 3950.0,
+   "lpod": "2026-11-28",
+   "avg180": 5900.0,
+   "avg12": 5900.0,
+   "npo": 2,
    "vend": [
+    {
+     "n": "KRISHNA POLYMERS",
+     "p": 3950.0,
+     "d": "2026-11-28"
+    },
     {
      "n": "BARODA BUSHINGS & INSULATORS PRIVATE LIMITED",
      "p": 7850.0,
@@ -60350,36 +60380,36 @@
    ]
   },
   "TMP-000-00605": {
-   "ew": 2.5,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
-   "tpm": null,
-   "lpo": 2.5,
-   "lpod": "2026-11-14",
-   "avg180": 2.5,
-   "avg12": 2.5,
-   "npo": 1,
-   "vend": [
-    {
-     "n": "Ranganatha Industries",
-     "p": 2.5,
-     "d": "2026-11-14"
-    }
-   ]
-  },
-  "TMP-000-00606": {
-   "ew": 1.3,
-   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "ew": 1.87,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
    "tpm": null,
    "lpo": 1.3,
-   "lpod": "2026-11-14",
-   "avg180": 1.3,
-   "avg12": 1.3,
-   "npo": 1,
+   "lpod": "2026-11-27",
+   "avg180": 1.9,
+   "avg12": 1.9,
+   "npo": 2,
    "vend": [
     {
      "n": "Ranganatha Industries",
      "p": 1.3,
-     "d": "2026-11-14"
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "TMP-000-00606": {
+   "ew": 1.93,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 2.5,
+   "lpod": "2026-11-27",
+   "avg180": 1.9,
+   "avg12": 1.9,
+   "npo": 2,
+   "vend": [
+    {
+     "n": "Ranganatha Industries",
+     "p": 2.5,
+     "d": "2026-11-27"
     }
    ]
   },
@@ -60958,6 +60988,810 @@
      "n": "Ranganatha Industries",
      "p": 850.0,
      "d": "2026-11-21"
+    }
+   ]
+  },
+  "FST-999-01116": {
+   "ew": 2.87,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 2.87,
+   "lpod": "2026-11-24",
+   "avg180": 2.87,
+   "avg12": 2.87,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "MVD FASTENERS PRIVATE LIMITED",
+     "p": 2.87,
+     "d": "2026-11-24"
+    }
+   ]
+  },
+  "CU-222-00474": {
+   "ew": 1300.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1300.0,
+   "lpod": "2026-11-25",
+   "avg180": 1300.0,
+   "avg12": 1300.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Copral Energy Private Limited",
+     "p": 1300.0,
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  "CU-222-00475": {
+   "ew": 1300.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1300.0,
+   "lpod": "2026-11-25",
+   "avg180": 1300.0,
+   "avg12": 1300.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Copral Energy Private Limited",
+     "p": 1300.0,
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  "EL-777-00822": {
+   "ew": 11.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 11.0,
+   "lpod": "2026-11-26",
+   "avg180": 11.0,
+   "avg12": 11.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "ENERGY MATTERS",
+     "p": 11.0,
+     "d": "2026-11-26"
+    }
+   ]
+  },
+  "EL-777-00823": {
+   "ew": 6.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 6.0,
+   "lpod": "2026-11-26",
+   "avg180": 6.0,
+   "avg12": 6.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "ENERGY MATTERS",
+     "p": 6.0,
+     "d": "2026-11-26"
+    }
+   ]
+  },
+  "MFS-111-00183": {
+   "ew": 510.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 510.0,
+   "lpod": "2026-11-26",
+   "avg180": 510.0,
+   "avg12": 510.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "ENERGY MATTERS",
+     "p": 510.0,
+     "d": "2026-11-26"
+    }
+   ]
+  },
+  "CC-555-00488": {
+   "ew": 138.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 138.0,
+   "avg12": 138.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CC-555-00489": {
+   "ew": 138.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 138.0,
+   "avg12": 138.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CC-555-00490": {
+   "ew": 138.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 138.0,
+   "lpod": "2026-11-27",
+   "avg180": 138.0,
+   "avg12": 138.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 138.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CF-555-01046": {
+   "ew": 50.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 50.0,
+   "lpod": "2026-11-27",
+   "avg180": 50.0,
+   "avg12": 50.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "GKX ENGINEERINGS INDIA",
+     "p": 50.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CF-555-01047": {
+   "ew": 155.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 155.0,
+   "lpod": "2026-11-27",
+   "avg180": 155.0,
+   "avg12": 155.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "GKX ENGINEERINGS INDIA",
+     "p": 155.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CF-555-01048": {
+   "ew": 45.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 45.0,
+   "lpod": "2026-11-27",
+   "avg180": 45.0,
+   "avg12": 45.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "GKX ENGINEERINGS INDIA",
+     "p": 45.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CF-555-01036": {
+   "ew": 60.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 60.0,
+   "lpod": "2026-11-27",
+   "avg180": 60.0,
+   "avg12": 60.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Bhagavathi Industries",
+     "p": 60.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CF-555-01037": {
+   "ew": 130.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 130.0,
+   "lpod": "2026-11-27",
+   "avg180": 130.0,
+   "avg12": 130.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Bhagavathi Industries",
+     "p": 130.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "PRD-SPL-00566": {
+   "ew": 2380.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 2380.0,
+   "lpod": "2026-11-27",
+   "avg180": 2380.0,
+   "avg12": 2380.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "DHAANISH MULTI TECH",
+     "p": 2380.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "PRD-SPL-00567": {
+   "ew": 170.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 170.0,
+   "lpod": "2026-11-27",
+   "avg180": 170.0,
+   "avg12": 170.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "DHAANISH MULTI TECH",
+     "p": 170.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "FST-999-00309": {
+   "ew": 8.5,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 8.5,
+   "lpod": "2026-11-27",
+   "avg180": 8.5,
+   "avg12": 8.5,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Shree Kuladevata Enterprises",
+     "p": 8.5,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "FST-999-00333": {
+   "ew": 13.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 13.0,
+   "lpod": "2026-11-27",
+   "avg180": 13.0,
+   "avg12": 13.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Shree Kuladevata Enterprises",
+     "p": 13.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "FST-999-00770": {
+   "ew": 11.5,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 11.5,
+   "lpod": "2026-11-27",
+   "avg180": 11.5,
+   "avg12": 11.5,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Shree Kuladevata Enterprises",
+     "p": 11.5,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CC-555-00506": {
+   "ew": 212.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 212.0,
+   "lpod": "2026-11-27",
+   "avg180": 212.0,
+   "avg12": 212.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 212.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CC-555-00507": {
+   "ew": 212.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 212.0,
+   "lpod": "2026-11-27",
+   "avg180": 212.0,
+   "avg12": 212.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 212.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "CC-555-00508": {
+   "ew": 212.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 212.0,
+   "lpod": "2026-11-27",
+   "avg180": 212.0,
+   "avg12": 212.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Manly Silicon Steel Pvt. Ltd.",
+     "p": 212.0,
+     "d": "2026-11-27"
+    }
+   ]
+  },
+  "PNI-000-10130": {
+   "ew": 27540.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 27540.0,
+   "lpod": "2026-11-28",
+   "avg180": 27540.0,
+   "avg12": 27540.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 27540.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10131": {
+   "ew": 22140.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 22140.0,
+   "lpod": "2026-11-28",
+   "avg180": 22140.0,
+   "avg12": 22140.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 22140.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10132": {
+   "ew": 675.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 675.0,
+   "lpod": "2026-11-28",
+   "avg180": 675.0,
+   "avg12": 675.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 675.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10133": {
+   "ew": 1080.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1080.0,
+   "lpod": "2026-11-28",
+   "avg180": 1080.0,
+   "avg12": 1080.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 1080.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10134": {
+   "ew": 150.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 150.0,
+   "lpod": "2026-11-28",
+   "avg180": 150.0,
+   "avg12": 150.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 150.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10135": {
+   "ew": 1485.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1485.0,
+   "lpod": "2026-11-28",
+   "avg180": 1485.0,
+   "avg12": 1485.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 1485.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10136": {
+   "ew": 3780.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 3780.0,
+   "lpod": "2026-11-28",
+   "avg180": 3780.0,
+   "avg12": 3780.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 3780.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10137": {
+   "ew": 1620.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1620.0,
+   "lpod": "2026-11-28",
+   "avg180": 1620.0,
+   "avg12": 1620.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 1620.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10138": {
+   "ew": 2430.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 2430.0,
+   "lpod": "2026-11-28",
+   "avg180": 2430.0,
+   "avg12": 2430.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 2430.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10139": {
+   "ew": 600.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 600.0,
+   "lpod": "2026-11-28",
+   "avg180": 600.0,
+   "avg12": 600.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 600.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10140": {
+   "ew": 32670.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 32670.0,
+   "lpod": "2026-11-28",
+   "avg180": 32670.0,
+   "avg12": 32670.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 32670.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10141": {
+   "ew": 29970.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 29970.0,
+   "lpod": "2026-11-28",
+   "avg180": 29970.0,
+   "avg12": 29970.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 29970.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10142": {
+   "ew": 22410.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 22410.0,
+   "lpod": "2026-11-28",
+   "avg180": 22410.0,
+   "avg12": 22410.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 22410.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10128": {
+   "ew": 1053000.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1053000.0,
+   "lpod": "2026-11-28",
+   "avg180": 1053000.0,
+   "avg12": 1053000.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 1053000.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PNI-000-10129": {
+   "ew": 1950.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1950.0,
+   "lpod": "2026-11-28",
+   "avg180": 1950.0,
+   "avg12": 1950.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Space Storage Solutions Pvt ltd",
+     "p": 1950.0,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "EL-777-00835": {
+   "ew": 1310.4,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1310.4,
+   "lpod": "2026-11-28",
+   "avg180": 1310.4,
+   "avg12": 1310.4,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Suman Electric Udyogs Pvt. Ltd.",
+     "p": 1310.4,
+     "d": "2026-11-28"
+    }
+   ]
+  },
+  "PRD-SPL-00108": {
+   "ew": 55.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 55.0,
+   "lpod": "2026-11-30",
+   "avg180": 55.0,
+   "avg12": 55.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Burhani Hardware Suppliers",
+     "p": 55.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "PRD-SPL-00139": {
+   "ew": 1340.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1340.0,
+   "lpod": "2026-11-30",
+   "avg180": 1340.0,
+   "avg12": 1340.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Burhani Hardware Suppliers",
+     "p": 1340.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "PRD-SPL-00190": {
+   "ew": 320.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 320.0,
+   "lpod": "2026-11-30",
+   "avg180": 320.0,
+   "avg12": 320.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Burhani Hardware Suppliers",
+     "p": 320.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "MEA-000-10602": {
+   "ew": 1265000.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 1265000.0,
+   "lpod": "2026-11-30",
+   "avg180": 1265000.0,
+   "avg12": 1265000.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "DELTA AUTOMATION SYSTEMS",
+     "p": 1265000.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "FST-999-01117": {
+   "ew": 7.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 7.0,
+   "lpod": "2026-11-30",
+   "avg180": 7.0,
+   "avg12": 7.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "MVD FASTENERS PRIVATE LIMITED",
+     "p": 7.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "FST-999-01118": {
+   "ew": 6.29,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 6.29,
+   "lpod": "2026-11-30",
+   "avg180": 6.29,
+   "avg12": 6.29,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "MVD FASTENERS PRIVATE LIMITED",
+     "p": 6.29,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "HNT-707-00388": {
+   "ew": 187.5,
+   "ewb": "age-weighted avg of 2 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 200.0,
+   "lpod": "2026-11-30",
+   "avg180": 187.5,
+   "avg12": 187.5,
+   "npo": 2,
+   "vend": [
+    {
+     "n": "ENERGY MATTERS",
+     "p": 175.0,
+     "d": "2026-11-30"
+    },
+    {
+     "n": "Azeez Trading Company",
+     "p": 200.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "HNT-707-00389": {
+   "ew": 175.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 175.0,
+   "lpod": "2026-11-30",
+   "avg180": 175.0,
+   "avg12": 175.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "ENERGY MATTERS",
+     "p": 175.0,
+     "d": "2026-11-30"
+    }
+   ]
+  },
+  "HNT-707-00390": {
+   "ew": 850.0,
+   "ewb": "age-weighted avg of 1 PO(s), half-life 90d",
+   "tpm": null,
+   "lpo": 850.0,
+   "lpod": "2026-11-30",
+   "avg180": 850.0,
+   "avg12": 850.0,
+   "npo": 1,
+   "vend": [
+    {
+     "n": "Azeez Trading Company",
+     "p": 850.0,
+     "d": "2026-11-30"
     }
    ]
   }
