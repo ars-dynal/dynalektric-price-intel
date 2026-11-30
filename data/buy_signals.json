@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T12:20:07Z",
+  "generated_at_utc": "2026-11-30T14:10:03Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
@@ -56,14 +56,14 @@
       "signal": "NEUTRAL",
       "cls": "neutral",
       "headline": "Mid-range \u2014 buy to plan",
-      "reason": "At \u20b9314/kg it sits 36% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -14% vs its 6-month average, 3-month momentum -14%. ",
+      "reason": "At \u20b9316/kg it sits 37% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -13% vs its 6-month average, 3-month momentum -13%. ",
       "action": "Buy to requirement; no strong timing edge either way.",
-      "cur": 313.75,
+      "cur": 315.5,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.356,
-      "mom3": -13.7,
-      "vs_avg6": -13.7
+      "pos": 0.366,
+      "mom3": -13.3,
+      "vs_avg6": -13.3
     }
   }
 }
