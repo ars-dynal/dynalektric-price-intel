@@ -1,7 +1,7 @@
 {
   "meta": {
     "unit": "INR_per_kg",
-    "generated_at_utc": "2026-11-30T14:10:03Z",
+    "generated_at_utc": "2026-12-01T21:45:59Z",
     "note": "Monthly benchmark price history, Rs/kg. Seeded from public sources; the daily workflow (update_history.py) upserts the current month's point from data/public_summary.json so the series self-builds going forward.",
     "basis_notes": {
       "Copper": "LME cash settlement (westmetall.com) converted to Rs/kg using that month's USD/INR. Consistent with the live dashboard number.",
@@ -59,6 +59,10 @@
         {
           "m": "2026-11",
           "v": 1144.97
+        },
+        {
+          "m": "2026-12",
+          "v": 1126.37
         }
       ]
     },
@@ -133,6 +137,10 @@
         {
           "m": "2026-11",
           "v": 367.9
+        },
+        {
+          "m": "2026-12",
+          "v": 367.9
         }
       ]
     },
@@ -158,6 +166,10 @@
         },
         {
           "m": "2026-11",
+          "v": 175.0
+        },
+        {
+          "m": "2026-12",
           "v": 175.0
         }
       ]
@@ -185,6 +197,10 @@
         {
           "m": "2026-11",
           "v": 62.0
+        },
+        {
+          "m": "2026-12",
+          "v": 62.0
         }
       ]
     },
@@ -210,6 +226,10 @@
         },
         {
           "m": "2026-11",
+          "v": 270.0
+        },
+        {
+          "m": "2026-12",
           "v": 270.0
         }
       ]
@@ -300,6 +320,10 @@
         {
           "m": "2026-11",
           "v": 315.5
+        },
+        {
+          "m": "2026-12",
+          "v": 309.0
         }
       ],
       "source": "Hindalco primary ready reckoner, P0610 / EC Grade / alloy A0 (hindalco.com)"

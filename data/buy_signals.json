@@ -1,32 +1,32 @@
 {
-  "generated_at_utc": "2026-11-30T14:10:03Z",
+  "generated_at_utc": "2026-12-01T21:45:59Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,145/kg it sits 6% up its trailing-12-month range (\u20b91,130\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -17%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,126/kg it sits 0% up its trailing-12-month range (\u20b91,126\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -19%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 1144.97,
-      "lo": 1129.6,
+      "cur": 1126.37,
+      "lo": 1126.37,
       "hi": 1389.26,
-      "pos": 0.059,
-      "mom3": -17.4,
-      "vs_avg6": -12.8
+      "pos": 0.0,
+      "mom3": -18.9,
+      "vs_avg6": -12.7
     },
     "Aluminium": {
       "signal": "HOLD",
       "cls": "hold",
       "headline": "Elevated \u2014 near the top of its year",
-      "reason": "At \u20b9368/kg it sits 100% up its trailing-12-month range (\u20b9241\u2013\u20b9368), +1% vs its 6-month average, 3-month momentum +0%. Multi-year high; NALCO guides that aluminium may ease into FY27 as alumina softens. A pullback is more likely than a further leg up.",
+      "reason": "At \u20b9368/kg it sits 100% up its trailing-12-month range (\u20b9241\u2013\u20b9368), +0% vs its 6-month average, 3-month momentum +0%. Multi-year high; NALCO guides that aluminium may ease into FY27 as alumina softens. A pullback is more likely than a further leg up.",
       "action": "Cover essential needs only; wait for a dip before opportunistic buying.",
       "cur": 367.9,
       "lo": 240.8,
       "hi": 367.9,
       "pos": 1.0,
       "mom3": 0.0,
-      "vs_avg6": 0.6
+      "vs_avg6": 0.3
     },
     "CRGO steel": {
       "signal": "NO SIGNAL",
@@ -56,14 +56,14 @@
       "signal": "NEUTRAL",
       "cls": "neutral",
       "headline": "Mid-range \u2014 buy to plan",
-      "reason": "At \u20b9316/kg it sits 37% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -13% vs its 6-month average, 3-month momentum -13%. ",
+      "reason": "At \u20b9309/kg it sits 33% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -10% vs its 6-month average, 3-month momentum -15%. ",
       "action": "Buy to requirement; no strong timing edge either way.",
-      "cur": 315.5,
+      "cur": 309.0,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.366,
-      "mom3": -13.3,
-      "vs_avg6": -13.3
+      "pos": 0.332,
+      "mom3": -15.1,
+      "vs_avg6": -9.8
     }
   }
 }
