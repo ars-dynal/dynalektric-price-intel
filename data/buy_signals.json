@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-03T02:52:05Z",
+  "generated_at_utc": "2026-12-04T04:40:24Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,143/kg it sits 5% up its trailing-12-month range (\u20b91,130\u2013\u20b91,389), -12% vs its 6-month average, 3-month momentum -18%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,141/kg it sits 5% up its trailing-12-month range (\u20b91,130\u2013\u20b91,389), -12% vs its 6-month average, 3-month momentum -18%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 1143.45,
+      "cur": 1141.35,
       "lo": 1129.6,
       "hi": 1389.26,
-      "pos": 0.053,
-      "mom3": -17.7,
-      "vs_avg6": -11.5
+      "pos": 0.045,
+      "mom3": -17.8,
+      "vs_avg6": -11.7
     },
     "Aluminium": {
       "signal": "HOLD",
@@ -53,17 +53,17 @@
       "cur": 270.0
     },
     "Aluminium conductor (Hindalco P0610)": {
-      "signal": "BUY",
-      "cls": "buy",
-      "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b9305/kg it sits 31% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -11% vs its 6-month average, 3-month momentum -16%. ",
-      "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 305.0,
+      "signal": "NEUTRAL",
+      "cls": "neutral",
+      "headline": "Mid-range \u2014 buy to plan",
+      "reason": "At \u20b9314/kg it sits 36% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -9% vs its 6-month average, 3-month momentum -14%. ",
+      "action": "Buy to requirement; no strong timing edge either way.",
+      "cur": 313.5,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.311,
-      "mom3": -16.2,
-      "vs_avg6": -10.8
+      "pos": 0.355,
+      "mom3": -13.8,
+      "vs_avg6": -8.7
     }
   }
 }
