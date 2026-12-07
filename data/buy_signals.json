@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T12:20:49Z",
+  "generated_at_utc": "2026-12-07T13:58:04Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
@@ -53,17 +53,17 @@
       "cur": 270.0
     },
     "Aluminium conductor (Hindalco P0610)": {
-      "signal": "BUY",
-      "cls": "buy",
-      "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b9308/kg it sits 33% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -10% vs its 6-month average, 3-month momentum -15%. ",
-      "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 308.25,
+      "signal": "NEUTRAL",
+      "cls": "neutral",
+      "headline": "Mid-range \u2014 buy to plan",
+      "reason": "At \u20b9318/kg it sits 38% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -8% vs its 6-month average, 3-month momentum -13%. ",
+      "action": "Buy to requirement; no strong timing edge either way.",
+      "cur": 317.5,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.328,
-      "mom3": -15.3,
-      "vs_avg6": -10.0
+      "pos": 0.376,
+      "mom3": -12.7,
+      "vs_avg6": -7.7
     }
   }
 }
