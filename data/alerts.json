@@ -14,10 +14,18 @@
       "Aluminium conductor (Hindalco P0610):2026-11",
       "Aluminium:2026-08",
       "Copper:2026-08",
-      "Copper:2026-11"
+      "Copper:2026-11",
+      "Copper:2026-12"
     ]
   },
   "alerts": [
+    {
+      "date": "2026-12-15",
+      "type": "BIG_MOVE",
+      "severity": "watch",
+      "metal": "Copper",
+      "message": "**Copper \u25bc 6.0%** to \u20b91,076/kg (2026-12 vs 2026-11)."
+    },
     {
       "date": "2026-12-05",
       "type": "BUY_FLIP",
@@ -96,5 +104,5 @@
       "message": "**Aluminium conductor (Hindalco P0610) \u25b2 5.1%** to \u20b9378/kg (2026-08 vs 2026-07)."
     }
   ],
-  "generated_at_utc": "2026-12-14T19:50:49Z"
+  "generated_at_utc": "2026-12-15T23:36:10Z"
 }
