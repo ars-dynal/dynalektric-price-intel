@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-15T23:36:10Z",
+  "generated_at_utc": "2026-12-16T14:42:42Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,076/kg it sits 0% up its trailing-12-month range (\u20b91,076\u2013\u20b91,389), -16% vs its 6-month average, 3-month momentum -23%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,059/kg it sits 0% up its trailing-12-month range (\u20b91,059\u2013\u20b91,389), -17% vs its 6-month average, 3-month momentum -24%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 1076.03,
-      "lo": 1076.03,
+      "cur": 1058.97,
+      "lo": 1058.97,
       "hi": 1389.26,
       "pos": 0.0,
-      "mom3": -22.5,
-      "vs_avg6": -16.0
+      "mom3": -23.8,
+      "vs_avg6": -17.2
     },
     "Aluminium": {
       "signal": "HOLD",
@@ -53,17 +53,17 @@
       "cur": 270.0
     },
     "Aluminium conductor (Hindalco P0610)": {
-      "signal": "NEUTRAL",
-      "cls": "neutral",
-      "headline": "Mid-range \u2014 buy to plan",
-      "reason": "At \u20b9319/kg it sits 39% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -7% vs its 6-month average, 3-month momentum -12%. ",
-      "action": "Buy to requirement; no strong timing edge either way.",
-      "cur": 319.25,
+      "signal": "BUY",
+      "cls": "buy",
+      "headline": "Favourable \u2014 price in the lower third of its year",
+      "reason": "At \u20b9290/kg it sits 23% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -15% vs its 6-month average, 3-month momentum -20%. ",
+      "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
+      "cur": 289.5,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.385,
-      "mom3": -12.2,
-      "vs_avg6": -7.3
+      "pos": 0.23,
+      "mom3": -20.4,
+      "vs_avg6": -14.7
     }
   }
 }

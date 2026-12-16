@@ -6,12 +6,13 @@
       "CRGO steel": "NO SIGNAL",
       "Mild Steel": "NO SIGNAL",
       "Stainless Steel": "NO SIGNAL",
-      "Aluminium conductor (Hindalco P0610)": "NEUTRAL"
+      "Aluminium conductor (Hindalco P0610)": "BUY"
     },
     "moved": [
       "Aluminium conductor (Hindalco P0610):2026-08",
       "Aluminium conductor (Hindalco P0610):2026-10",
       "Aluminium conductor (Hindalco P0610):2026-11",
+      "Aluminium conductor (Hindalco P0610):2026-12",
       "Aluminium:2026-08",
       "Copper:2026-08",
       "Copper:2026-11",
@@ -19,6 +20,20 @@
     ]
   },
   "alerts": [
+    {
+      "date": "2026-12-16",
+      "type": "BIG_MOVE",
+      "severity": "watch",
+      "metal": "Aluminium conductor (Hindalco P0610)",
+      "message": "**Aluminium conductor (Hindalco P0610) \u25bc 8.2%** to \u20b9290/kg (2026-12 vs 2026-11)."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "BUY_FLIP",
+      "severity": "opportunity",
+      "metal": "Aluminium conductor (Hindalco P0610)",
+      "message": "**Aluminium conductor (Hindalco P0610) \u2192 BUY.** Favourable \u2014 price in the lower third of its year Good stock-up window \u2014 bring forward non-urgent volumes."
+    },
     {
       "date": "2026-12-15",
       "type": "BIG_MOVE",
@@ -104,5 +119,5 @@
       "message": "**Aluminium conductor (Hindalco P0610) \u25b2 5.1%** to \u20b9378/kg (2026-08 vs 2026-07)."
     }
   ],
-  "generated_at_utc": "2026-12-15T23:36:10Z"
+  "generated_at_utc": "2026-12-16T14:42:43Z"
 }
