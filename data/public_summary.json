@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T09:56:00Z",
+  "generated_at_utc": "2026-12-19T09:30:52Z",
   "aluminium": {
     "price_per_kg": 367.9,
     "price_band": "362,050\u2013373,750/MT",
@@ -8,11 +8,11 @@
     "grades": "Foil: IA60 / grade 1050; bus bar same NALCO basis"
   },
   "copper": {
-    "price_per_kg": 1097.68,
-    "usd_per_tonne": 11892.5,
-    "usdinr": 92.3,
+    "price_per_kg": 1095.35,
+    "usd_per_tonne": 11866.0,
+    "usdinr": 92.31,
     "usdinr_source": "api.frankfurter.app",
-    "settlement_date": "17 Dec 2026",
+    "settlement_date": "18 Dec 2026",
     "source": "LME cash settlement via westmetall.com"
   },
   "crgo_steel": {
