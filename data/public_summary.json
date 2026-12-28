@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T10:36:34Z",
+  "generated_at_utc": "2026-12-28T12:04:23Z",
   "aluminium": {
     "price_per_kg": 367.9,
     "price_band": "362,050\u2013373,750/MT",
@@ -57,10 +57,10 @@
   },
   "data_source": "live_erp_purchase_order_history",
   "aluminium_hindalco": {
-    "price_per_kg": 294.25,
-    "ec_wire_rod_per_kg": 303.0,
+    "price_per_kg": 288.5,
+    "ec_wire_rod_per_kg": 297.25,
     "grade": "EC Grade, alloy A0, product code P0610",
-    "effective_date": "23.12.2026",
+    "effective_date": "25.12.2026",
     "source": "Hindalco primary ready reckoner (hindalco.com)"
   }
 }
