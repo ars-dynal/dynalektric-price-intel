@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-28T12:04:24Z",
+  "generated_at_utc": "2026-12-29T11:27:58Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,100/kg it sits 0% up its trailing-12-month range (\u20b91,100\u2013\u20b91,389), -14% vs its 6-month average, 3-month momentum -21%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,117/kg it sits 0% up its trailing-12-month range (\u20b91,117\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -20%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 1100.1,
-      "lo": 1100.1,
+      "cur": 1116.95,
+      "lo": 1116.95,
       "hi": 1389.26,
       "pos": 0.0,
-      "mom3": -20.8,
-      "vs_avg6": -14.4
+      "mom3": -19.6,
+      "vs_avg6": -13.3
     },
     "Aluminium": {
       "signal": "HOLD",
