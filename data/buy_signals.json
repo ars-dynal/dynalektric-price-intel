@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-29T11:27:58Z",
+  "generated_at_utc": "2026-12-30T11:03:31Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,117/kg it sits 0% up its trailing-12-month range (\u20b91,117\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -20%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,116/kg it sits 0% up its trailing-12-month range (\u20b91,116\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -20%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 1116.95,
-      "lo": 1116.95,
+      "cur": 1116.04,
+      "lo": 1116.04,
       "hi": 1389.26,
       "pos": 0.0,
-      "mom3": -19.6,
-      "vs_avg6": -13.3
+      "mom3": -19.7,
+      "vs_avg6": -13.4
     },
     "Aluminium": {
       "signal": "HOLD",
@@ -56,14 +56,14 @@
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b9288/kg it sits 22% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -15% vs its 6-month average, 3-month momentum -21%. ",
+      "reason": "At \u20b9284/kg it sits 20% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -16% vs its 6-month average, 3-month momentum -22%. ",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
-      "cur": 288.5,
+      "cur": 284.25,
       "lo": 245.5,
       "hi": 437.0,
-      "pos": 0.225,
-      "mom3": -20.7,
-      "vs_avg6": -14.9
+      "pos": 0.202,
+      "mom3": -21.9,
+      "vs_avg6": -16.0
     }
   }
 }
