@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-31T11:24:20Z",
+  "generated_at_utc": "2027-01-01T11:37:32Z",
   "disclaimer": "Procurement decision-support based on public benchmark prices. Not investment advice; prices can move against any signal.",
   "signals": {
     "Copper": {
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b91,123/kg it sits 0% up its trailing-12-month range (\u20b91,123\u2013\u20b91,389), -13% vs its 6-month average, 3-month momentum -19%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
+      "reason": "At \u20b91,123/kg it sits 0% up its trailing-12-month range (\u20b91,123\u2013\u20b91,389), -11% vs its 6-month average, 3-month momentum -18%. Near record 2026 highs on a structural refined-copper deficit; Goldman Sachs sees only a modest decline later in the year. Downside is limited.",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
       "cur": 1122.75,
       "lo": 1122.75,
       "hi": 1389.26,
       "pos": 0.0,
-      "mom3": -19.2,
-      "vs_avg6": -12.9
+      "mom3": -18.2,
+      "vs_avg6": -10.6
     },
     "Aluminium": {
       "signal": "HOLD",
@@ -26,7 +26,7 @@
       "hi": 367.9,
       "pos": 1.0,
       "mom3": 0.0,
-      "vs_avg6": 0.3
+      "vs_avg6": 0.0
     },
     "CRGO steel": {
       "signal": "NO SIGNAL",
@@ -56,14 +56,14 @@
       "signal": "BUY",
       "cls": "buy",
       "headline": "Favourable \u2014 price in the lower third of its year",
-      "reason": "At \u20b9284/kg it sits 20% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -16% vs its 6-month average, 3-month momentum -22%. ",
+      "reason": "At \u20b9284/kg it sits 20% up its trailing-12-month range (\u20b9246\u2013\u20b9437), -13% vs its 6-month average, 3-month momentum -17%. ",
       "action": "Good stock-up window \u2014 bring forward non-urgent volumes.",
       "cur": 284.25,
       "lo": 245.5,
       "hi": 437.0,
       "pos": 0.202,
-      "mom3": -21.9,
-      "vs_avg6": -16.0
+      "mom3": -17.3,
+      "vs_avg6": -12.8
     }
   }
 }

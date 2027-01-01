@@ -1,7 +1,7 @@
 {
   "meta": {
     "unit": "INR_per_kg",
-    "generated_at_utc": "2026-12-31T11:24:20Z",
+    "generated_at_utc": "2027-01-01T11:37:32Z",
     "note": "Monthly benchmark price history, Rs/kg. Seeded from public sources; the daily workflow (update_history.py) upserts the current month's point from data/public_summary.json so the series self-builds going forward.",
     "basis_notes": {
       "Copper": "LME cash settlement (westmetall.com) converted to Rs/kg using that month's USD/INR. Consistent with the live dashboard number.",
@@ -62,6 +62,10 @@
         },
         {
           "m": "2026-12",
+          "v": 1122.75
+        },
+        {
+          "m": "2027-01",
           "v": 1122.75
         }
       ]
@@ -141,6 +145,10 @@
         {
           "m": "2026-12",
           "v": 367.9
+        },
+        {
+          "m": "2027-01",
+          "v": 367.9
         }
       ]
     },
@@ -170,6 +178,10 @@
         },
         {
           "m": "2026-12",
+          "v": 175.0
+        },
+        {
+          "m": "2027-01",
           "v": 175.0
         }
       ]
@@ -201,6 +213,10 @@
         {
           "m": "2026-12",
           "v": 62.0
+        },
+        {
+          "m": "2027-01",
+          "v": 62.0
         }
       ]
     },
@@ -230,6 +246,10 @@
         },
         {
           "m": "2026-12",
+          "v": 270.0
+        },
+        {
+          "m": "2027-01",
           "v": 270.0
         }
       ]
@@ -323,6 +343,10 @@
         },
         {
           "m": "2026-12",
+          "v": 284.25
+        },
+        {
+          "m": "2027-01",
           "v": 284.25
         }
       ],
