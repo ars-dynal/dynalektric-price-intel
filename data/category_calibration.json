@@ -1,70 +1,70 @@
 {
- "generated_at_utc": "2026-12-01T22:16:11Z",
+ "generated_at_utc": "2027-01-01T12:12:51Z",
  "note": "Per-category-prefix median signed prediction error from the back-test. price_anchor applies the OPPOSITE sign, capped by calibration_cap_pct, only when n >= calibration_min_lines.",
  "prefixes": {
-  "FS": {
-   "bias_pct": 0.0,
-   "n": 3870
-  },
-  "AL": {
-   "bias_pct": -3.85,
-   "n": 106
-  },
-  "IN": {
-   "bias_pct": -1.0,
-   "n": 1171
-  },
-  "CH": {
-   "bias_pct": -2.6,
-   "n": 354
-  },
-  "CF": {
-   "bias_pct": 0.0,
-   "n": 336
-  },
-  "CC": {
-   "bias_pct": -0.0,
-   "n": 203
-  },
   "CM": {
    "bias_pct": 0.0,
-   "n": 461
-  },
-  "EL": {
-   "bias_pct": -0.1,
-   "n": 897
-  },
-  "PK": {
-   "bias_pct": 0.0,
-   "n": 187
+   "n": 573
   },
   "TM": {
    "bias_pct": 0.0,
-   "n": 581
+   "n": 821
   },
-  "WD": {
-   "bias_pct": -2.2,
-   "n": 59
+  "EL": {
+   "bias_pct": -0.1,
+   "n": 1239
   },
   "AN": {
+   "bias_pct": -0.4,
+   "n": 735
+  },
+  "CH": {
+   "bias_pct": -2.7,
+   "n": 450
+  },
+  "FS": {
    "bias_pct": 0.0,
-   "n": 568
+   "n": 5486
+  },
+  "AL": {
+   "bias_pct": -1.5,
+   "n": 174
+  },
+  "MF": {
+   "bias_pct": -1.2,
+   "n": 89
+  },
+  "PK": {
+   "bias_pct": 0.0,
+   "n": 269
+  },
+  "IN": {
+   "bias_pct": -2.3,
+   "n": 1500
   },
   "PN": {
    "bias_pct": 0.0,
-   "n": 401
+   "n": 538
   },
   "CU": {
    "bias_pct": -5.4,
-   "n": 872
+   "n": 1058
   },
-  "MF": {
+  "CF": {
    "bias_pct": 0.0,
-   "n": 58
+   "n": 414
+  },
+  "CC": {
+   "bias_pct": 0.0,
+   "n": 241
   },
   "EN": {
    "bias_pct": 0.0,
-   "n": 48
+   "n": 75
+  },
+  "WD": {
+   "bias_pct": -4.4,
+   "n": 71
   },
   "WB": {
    "bias_pct": 0.0,
@@ -76,11 +76,11 @@
   },
   "HN": {
    "bias_pct": 4.3,
-   "n": 12
+   "n": 16
   },
   "RL": {
-   "bias_pct": -7.9,
-   "n": 4
+   "bias_pct": -7.1,
+   "n": 6
   }
  }
 }
